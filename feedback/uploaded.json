@@ -14680,6 +14680,20 @@
       "description": "Your heart beats, your skull listens. The baffling science of bone‑conducted heartbeat perception.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 33,
       "thumbnail": "https://i.ytimg.com/vi/6zOAZ8nsSrs/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.5855,
+      "rrp_hook": 0.5566,
+      "rrp_all": 0.5931,
+      "rrp_thirds": [
+        0.5098,
+        0.4987,
+        0.7605
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 41.8,
+      "points": 100,
+      "fetched_at": "2026-12-02T17:51:08.834607+00:00"
     }
   },
   {
@@ -14705,7 +14719,36 @@
     "hook_score": 10,
     "word_count": 86,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-11/20261130_034048_mind_bender_12_the_95_of_the_universe_youll_never_.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "y-iX8FTuMFM",
+      "title": "MIND BENDER #12 | 🔭 The 95% of the Universe You’ll Never See 🌌",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-11-30T03:43:49Z",
+      "views": 223,
+      "likes": 5,
+      "comments": 1,
+      "engagement_rate": 2.691,
+      "views_per_day": 112,
+      "tags": [
+        "astronomy",
+        "curiosity",
+        "dark energy",
+        "dark matter",
+        "did you know",
+        "facts",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "The hidden 95% of cosmos revealed in 45 seconds.\n\n📺 MIND BENDER — A fact that breaks your brain, daily.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 35,
+      "thumbnail": "https://i.ytimg.com/vi/y-iX8FTuMFM/hqdefault.jpg"
+    }
   },
   {
     "id": "jRACsAkPcyU",
@@ -14730,6 +14773,31 @@
     "hook_score": 6,
     "word_count": 85,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261201_110941_unsolved_76_why_dawn_turns_pink_the_skys_hidden_se.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "uE5grElHzow",
+    "title": "MIND BENDER #13 | 🧠 Your Memories Rewrite Themselves EVERY TIME 🕰️",
+    "uploaded_at": "2026-12-02T17:50:44.861445+00:00",
+    "hook": "Your memories change the instant you remember them.",
+    "script": "Your memories change the instant you remember them. Your brain doesn’t keep a perfect video; each time you recall, it rebuilds the memory with today’s feelings and expectations. In lab tests, witnesses retold a simple event after just 24 hours, and researchers found up to 70% of the details had shifted—people added colors, altered faces, even invented dialogue. Modern brain scans show the hippocampus firing anew each time, essentially writing a fresh version of the past. So the past you recall isn’t history—it’s a story your mind is still writing.",
+    "topic": "How recalling memories rewrites them instantly",
+    "tags": [
+      "memory",
+      "psychology",
+      "brain",
+      "cognitivebias",
+      "science"
+    ],
+    "affiliate_program": "",
+    "archetype": "mind_blowing_fact",
+    "series": "MIND BENDER",
+    "episode": 13,
+    "voice": "en-US-AndrewMultilingualNeural",
+    "visual_variant": "photos",
+    "hook_score": 8,
+    "word_count": 90,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261202_174812_mind_bender_13_your_memories_rewrite_themselves_ev.mp4",
     "stats_fetched": false
   }
 ]
