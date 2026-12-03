@@ -1,5 +1,27 @@
 {
-  "checked": "2026-12-02T17:48:05.649223",
+  "checked": "2026-12-03T21:45:43.736851",
   "threshold": 5000,
-  "alerts": []
+  "alerts": [
+    {
+      "id": "yqXJsX9E5tk",
+      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
+      "channel": "Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "published": "2026-12-03T14:38:22Z",
+      "views": 5930,
+      "likes": 348,
+      "comments": 15,
+      "engagement_rate": 6.121,
+      "views_per_day": 5930,
+      "tags": [
+        "computers",
+        "computerphile",
+        "computer",
+        "science"
+      ],
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
+      "duration_secs": 40,
+      "thumbnail": "https://i.ytimg.com/vi/yqXJsX9E5tk/hqdefault.jpg"
+    }
+  ]
 }
