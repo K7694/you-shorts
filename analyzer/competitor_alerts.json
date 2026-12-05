@@ -1,18 +1,18 @@
 {
-  "checked": "2026-12-03T21:45:43.736851",
+  "checked": "2026-12-05T03:47:28.417635",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "yqXJsX9E5tk",
-      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
+      "id": "2EJh6l_JXss",
+      "title": "The Math that Protects Your Data - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-03T14:38:22Z",
-      "views": 5930,
-      "likes": 348,
-      "comments": 15,
-      "engagement_rate": 6.121,
-      "views_per_day": 5930,
+      "published": "2026-12-04T13:00:12Z",
+      "views": 8730,
+      "likes": 122,
+      "comments": 1,
+      "engagement_rate": 1.409,
+      "views_per_day": 8730,
       "tags": [
         "computers",
         "computerphile",
@@ -20,8 +20,29 @@
         "science"
       ],
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
-      "duration_secs": 40,
-      "thumbnail": "https://i.ytimg.com/vi/yqXJsX9E5tk/hqdefault.jpg"
+      "duration_secs": 24,
+      "thumbnail": "https://i.ytimg.com/vi/2EJh6l_JXss/hqdefault.jpg"
+    },
+    {
+      "id": "lu3m3ROlnfE",
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "channel": "Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "published": "2026-12-04T15:00:05Z",
+      "views": 5770,
+      "likes": 91,
+      "comments": 2,
+      "engagement_rate": 1.612,
+      "views_per_day": 5770,
+      "tags": [
+        "computers",
+        "computerphile",
+        "computer",
+        "science"
+      ],
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
+      "duration_secs": 59,
+      "thumbnail": "https://i.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg"
     }
   ]
 }
