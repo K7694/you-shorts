@@ -1,18 +1,18 @@
 {
-  "checked": "2026-12-05T03:47:28.417635",
+  "checked": "2026-12-06T03:27:08.719486",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "2EJh6l_JXss",
-      "title": "The Math that Protects Your Data - Computerphile",
+      "id": "wD6PIkC2mBg",
+      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-04T13:00:12Z",
-      "views": 8730,
-      "likes": 122,
-      "comments": 1,
-      "engagement_rate": 1.409,
-      "views_per_day": 8730,
+      "published": "2026-12-05T17:30:13Z",
+      "views": 19176,
+      "likes": 490,
+      "comments": 16,
+      "engagement_rate": 2.639,
+      "views_per_day": 19176,
       "tags": [
         "computers",
         "computerphile",
@@ -20,29 +20,8 @@
         "science"
       ],
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
-      "duration_secs": 24,
-      "thumbnail": "https://i.ytimg.com/vi/2EJh6l_JXss/hqdefault.jpg"
-    },
-    {
-      "id": "lu3m3ROlnfE",
-      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
-      "channel": "Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-04T15:00:05Z",
-      "views": 5770,
-      "likes": 91,
-      "comments": 2,
-      "engagement_rate": 1.612,
-      "views_per_day": 5770,
-      "tags": [
-        "computers",
-        "computerphile",
-        "computer",
-        "science"
-      ],
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
-      "duration_secs": 59,
-      "thumbnail": "https://i.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg"
+      "duration_secs": 37,
+      "thumbnail": "https://i.ytimg.com/vi/wD6PIkC2mBg/hqdefault.jpg"
     }
   ]
 }
