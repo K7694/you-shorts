@@ -1,38 +1,38 @@
-# YOU — Weekly Report · 2026-11-29 07:09 UTC
+# YOU — Weekly Report · 2026-12-06 07:16 UTC
 
 Read the **Falsifiers** table first. Everything else is context.
 
 ## Channel
-- **98 subs** · 88,870 views · 217 videos (lifetime)
-- last 30 d Shorts: **9,776 views** · 13 subs · **1.33 subs/1k**
+- **99 subs** · 91,150 views · 224 videos (lifetime)
+- last 30 d Shorts: **9,910 views** · 11 subs · **1.11 subs/1k**
 
 ## Shorts — views at 48 h (equal-age cohorts)
 | cohort | n | median | mean | ≥50 | max | window |
 |---|---|---|---|---|---|---|
-| last 30 | 30 | **174** | 339 | 23 | 1190 | 2026-10-28 → 2026-11-26 |
-| prior 30 | 30 | 512 | 586 | 26 | 1180 | 2026-09-27 → 2026-10-27 |
+| last 30 | 30 | **202** | 330 | 24 | 1190 | 2026-11-05 → 2026-12-03 |
+| prior 30 | 30 | 435 | 543 | 25 | 1180 | 2026-10-05 → 2026-11-04 |
 
-last/prior median ratio: **×0.34** (the falsifier bar is ×0.53; anything between 0.53 and 1.88 is noise at n=30)
+last/prior median ratio: **×0.47** (the falsifier bar is ×0.53; anything between 0.53 and 1.88 is noise at n=30)
 
-last 10 uploads: 11-17 **406** UNSOLVED · 11-18 **33** UNSOLVED · 11-19 **1190** HOW IT WORKS · 11-20 **162** UNSOLVED · 11-21 **295** UNSOLVED · 11-22 **1079** UNSOLVED · 11-23 **3** HOW IT WORKS · 11-24 **433** UNSOLVED · 11-25 **348** HOW IT WORKS · 11-26 **54** UNSOLVED
+last 10 uploads: 11-25 **348** HOW IT WORKS · 11-26 **54** UNSOLVED · 11-27 **769** UNSOLVED · 11-28 **652** UNSOLVED · 11-29 **529** UNSOLVED · 11-30 **223** MIND BENDER · 12-01 **241** UNSOLVED · 12-02 **220** MIND BENDER · 12-02 **47** UNSOLVED · 12-03 **71** UNSOLVED
 
 ## Geography (90 d)
 - top: **US** · US+UK+CA+AU **76.5%** · India 4.9% · fetched 2026-09-12
 - US 70.0% · PH 9.5% · IN 4.9% · GB 3.2% · DE 3.0%
 
 ## Retention (peer-relative, 0.50 = median comparable video)
-- recorded **149 / 244** eligible (≥72 h old)
-- last 30 recorded: opening 0.378 · middle **0.382** · final 0.646 · overall 0.472 (n=30)
+- recorded **157 / 251** eligible (≥72 h old)
+- last 30 recorded: opening 0.361 · middle **0.356** · final 0.613 · overall 0.446 (n=30)
 
 ## Long-form
-- 9 uploads · 30 d: 2 views · **0.2 watch-hours** (of 4,000)
+- 9 uploads · 30 d: 2 views · **0.0 watch-hours** (of 4,000)
   - 2026-08-30 The Unsolved Mysteries That Could Rewrite Physics
   - 2026-09-06 The Unsolved Mysteries That Could Rewrite Physics
   - 2026-09-13 What the Universe Hides: 6 Unsolved Mysteries That
 
 ## Pipeline
-- CI last 7: 11-29 ✅ · 11-28 ✅ · 11-28 ✅ · 11-27 ✅ · 11-27 ✅ · 11-26 ✅ · 11-26 ✅
-- scheduled start delay vs nominal cron: min 4h24 · median **8h53** · max 12h56
+- CI last 7: 12-06 ✅ · 12-05 ✅ · 12-05 ✅ · 12-04 ✅ · 12-04 ✅ · 12-03 ✅ · 12-02 ✅
+- scheduled start delay vs nominal cron: min 0h41 · median **10h53** · max 23h08
 - render archive: **30 / 30** of records since the archive shipped have a URL
 - LLM chain: groq → gemini → cerebras → openrouter (Cerebras 402 — billing; probe at session open)
 
