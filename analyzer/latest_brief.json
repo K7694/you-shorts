@@ -1,120 +1,120 @@
 {
-  "generated": "2026-12-06T03:27:13.698343",
+  "generated": "2026-12-07T03:46:11.003091",
   "analysis": {
     "market_pulse": {
       "top_3_trending_topics": [
-        "DIY physics experiments that can be done at home",
-        "Mind\u2011blowing space anomalies (e.g., rogue planets, dark matter effects)",
-        "Counter\u2011intuitive everyday physics (why objects fall faster in vacuum, etc.)"
+        "DIY physics hacks that look like magic",
+        "Extreme real\u2011world applications of obscure science (e.g., magnetic hoverboards, leg\u2011powered planes)",
+        "Mind\u2011blowing space visuals with a single surprising fact"
       ],
       "top_3_trending_hook_styles": [
-        "Shock\u2011value claim + emoji: \"He Put 336 Dents in a Golf Ball\u2026 Then Changed Golf Forever! \ud83d\ude31\u26f3\"",
-        "Challenge/dares: \"Can You Last 2 Minutes Here?\"",
-        "Mystery question + promise of answer: \"Why Earth Once Had Two Moons \ud83d\udc80!\""
+        "\"You won't believe what this everyday object can do...\" (e.g., He Built a Magnetic Hoverboard!)",
+        "\"The secret they never told you about ___!\" (e.g., The Secret Honda Owners Never Knew!)",
+        "\"What happens when ___?\" with a rapid visual demo (e.g., What Happens When You Shoot in Water?)"
       ],
-      "avg_engagement_rate": "1.84%",
-      "best_performing_content_type": "Shorts that combine a bold, sensational hook with a quick visual demo or striking animation (under 45 seconds).",
-      "viral_trigger": "A single, surprising claim that can be visualized instantly and answered within the first 5 seconds."
+      "avg_engagement_rate": "1.32%",
+      "best_performing_content_type": "Fast\u2011paced, 15\u2011second visual experiments paired with a bold, curiosity\u2011driven hook and a single, mind\u2011blowing fact.",
+      "viral_trigger": "A single, counter\u2011intuitive visual that defies everyday expectations, revealed within the first 3 seconds."
     },
     "competitor_intelligence": {
       "winning_channels": [
         "Computerphile",
         "SciShow"
       ],
-      "their_secret": "They pair a high\u2011concept, niche science question with crystal\u2011clear, fast\u2011paced visual explanations and always embed a concrete, relatable analogy that viewers can picture in seconds.",
+      "their_secret": "They combine a high\u2011production visual (animation or slow\u2011mo) with a concise, question\u2011based title that promises a paradox or a \u2018bigger than life\u2019 comparison, then deliver a single, well\u2011explained answer in under 60 seconds.",
       "title_patterns": [
-        "\"Why Your ___ is ___ (for now!)\"",
-        "\"The ___ That ___\"",
-        "\"How ___ Works in ___ Seconds\""
+        "\"[Phenomenon] vs. [Unexpected Comparison]\"",
+        "\"Why ___ is actually ___\"",
+        "\"The [Adjective] Secret Behind ___\""
       ],
       "hook_patterns": [
-        "Bold myth\u2011busting statement + \"Did you know?\"",
-        "Immediate visual teaser (e.g., \"Watch this metal melt in 0.2s!\")",
-        "Direct challenge to the viewer\u2019s belief"
+        "\"What if I told you ___?\"",
+        "\"Watch what happens when ___\"",
+        "\"This looks impossible, but ___\""
       ],
       "topics_they_avoid": [
-        "Over\u2011used internet myths (e.g., polarized lenses underwater)",
-        "Very niche historical artifacts without a clear modern tie\u2011in"
+        "Over\u2011explored myth debunks (e.g., cats always land on feet)",
+        "Highly technical deep\u2011dive without a visual hook"
       ]
     },
     "my_channel_diagnosis": {
       "best_performing_video": "UNSOLVED #64 | \ud83d\udd73\ufe0f The Mountain\u2011Sized Black Hole That Breaks Physics",
-      "worst_performing_video": "UNSOLVED #78 | \ud83d\udd17 Can a Paperclip Defy Physics? \ud83e\uddca\u2728",
+      "worst_performing_video": "UNSOLVED #77 | \ud83d\ude80 Magnetic Hoverboard Mystery: The Physics They Won\u2019t Reveal",
       "my_strengths": [
-        "Strong unsolved\u2011mystery framing that sparks curiosity",
-        "Consistent branding with emojis and bold thumbnails"
+        "Strong niche focus on unsolved mysteries & counter\u2011intuitive physics",
+        "Consistent branding with emojis and clear \u201cUNSOLVED / HOW IT WORKS\u201d tags"
       ],
       "my_gaps": [
-        "Low click\u2011through on titles that lack a clear promise",
-        "Insufficient visual hook in the first 3 seconds for many videos"
+        "Low visual impact \u2013 many videos rely on static images or narration",
+        "Hooks often start with a statement rather than a question, reducing click\u2011through"
       ],
-      "retention_problem": "Viewers drop after the initial 5\u2011second hook because the visual narrative slows down; pacing needs to stay rapid with continuous motion or text overlays."
+      "retention_problem": "Viewers drop after the first 5\u20117 seconds because the opening does not pose an immediate, unanswered question or show a striking visual that promises a payoff."
     },
     "content_opportunities": [
       {
         "rank": 1,
-        "topic": "Why a single grain of sand can stop a tsunami \u2013 the physics of wave interference",
-        "why": "Wave\u2011interference videos have 2.3\u00d7 higher view\u2011day velocity in the last 30\u202fdays; combines mystery with a simple visual demo.",
-        "hook": "What if I told you ONE grain of sand could halt a tsunami?",
-        "title": "One Grain of Sand Can Stop a Tsunami? \ud83c\udf0a The Crazy Physics Explained!",
+        "topic": "The Real Physics Behind \u2018Quantum Levitation\u2019 (Superconductors Floating Above Magnets)",
+        "why": "Quantum levitation spikes in searches after any new superconductor breakthrough; competitor videos on magnetic hoverboards are trending, but none explain the underlying science in a 30\u2011second format.",
+        "hook": "What if I told you a train can float without any tracks?",
+        "title": "Quantum Levitation Explained in 15 Seconds \u2013 The Train That Floats!",
         "estimated_performance": "viral",
-        "urgency": "Recent news about coastal flooding spikes interest in wave\u2011physics explanations."
+        "urgency": "A major superconductor discovery was announced last week, driving a surge in related queries."
       },
       {
         "rank": 2,
-        "topic": "The hidden sound of the universe \u2013 why space isn\u2019t silent",
-        "why": "Audio\u2011focused space shorts (e.g., Aurora song) are gaining 1.9\u00d7 views/day; ties to popular \u201cspace sounds\u201d trend.",
-        "hook": "Space is louder than you think \u2013 hear the universe\u2019s secret song!",
-        "title": "The Universe\u2019s Secret Song \ud83c\udfb6 Why Space Isn\u2019t Silent",
+        "topic": "Why the Sky Turns Green Before a Tornado (and How to Spot It)",
+        "why": "Weather\u2011related \u201cgreen sky\u201d searches jump 120% during tornado season; similar sky\u2011color videos have high velocity in the trending list.",
+        "hook": "Ever wondered why the sky sometimes looks like a traffic light?",
+        "title": "Green Sky Warning: The Hidden Signal of an Incoming Tornado",
         "estimated_performance": "high",
-        "urgency": "JWST released new spectrograph data this week, fueling curiosity about cosmic vibrations."
+        "urgency": "Tornado alerts are active across the US this week, creating immediate relevance."
       },
       {
         "rank": 3,
-        "topic": "How a simple magnet can levitate a frog \u2013 the science of diamagnetism",
-        "why": "Magnet\u2011levitation demos have 1.7\u00d7 higher engagement; the frog experiment is visually shocking and not yet covered on your channel.",
-        "hook": "Watch a frog float in mid\u2011air with just a magnet!",
-        "title": "Floating Frog! \ud83d\udc38 The Real Science Behind Magnetic Levitation",
+        "topic": "The Mystery of \u2018Fast Radio Bursts\u2019 \u2013 Cosmic Signals We Can\u2019t Explain",
+        "why": "Fast Radio Bursts (FRBs) have a 3\u2011day spike in YouTube searches after a new detection was published; no short\u2011form channel has yet turned this into a 30\u2011second visual hook.",
+        "hook": "A cosmic ping that lasts a millisecond\u2014what is the universe shouting at us?",
+        "title": "Fast Radio Bursts: The Universe\u2019s Shortest, Loudest Mystery",
         "estimated_performance": "medium",
-        "urgency": "Recent viral TikTok of levitating objects has spiked interest in diamagnetism."
+        "urgency": "New FRB source identified yesterday, trending on science news sites."
       }
     ],
     "next_video_brief": {
-      "topic": "Why a single grain of sand can stop a tsunami \u2013 the physics of wave interference",
-      "hook": "What if I told you ONE grain of sand could halt a tsunami?",
-      "script_direction": "Start with a quick animation of a massive wave crashing, then cut to a single grain of sand placed at a critical point. Explain constructive/destructive interference in plain terms, using a split\u2011screen of water ripple experiments. End with a punchy takeaway: tiny actions can have massive effects.",
-      "title": "One Grain of Sand Can Stop a Tsunami? \ud83c\udf0a The Crazy Physics Explained!",
+      "topic": "Quantum Levitation (Superconductors Floating Above Magnets)",
+      "hook": "What if I told you a train can float without any tracks?",
+      "script_direction": "Start with a rapid clip of a superconductor levitating over a magnet, then cut to a quick 2\u2011sentence explanation of the Meissner effect and flux pinning, ending with a punchy line about future mag\u2011lev trains. Keep tone enthusiastic, visual\u2011first, and under 30 seconds.",
+      "title": "Quantum Levitation Explained in 15 Seconds \u2013 The Train That Floats!",
       "tags": [
-        "wave interference",
-        "tsunami",
-        "physics experiment",
-        "science short",
-        "curiosity"
+        "quantum levitation",
+        "superconductor",
+        "maglev",
+        "physics short",
+        "science hack"
       ],
       "hashtags": [
         "#shorts",
-        "#physics",
-        "#tsunami"
+        "#quantum",
+        "#levitation"
       ],
-      "thumbnail_concept": "Close\u2011up of a massive wave on the left, a single sparkling grain of sand on the right, with bold red text \u201cSTOP TSUNAMI?\u201d",
+      "thumbnail_concept": "Close\u2011up of a glowing superconductor hovering above a bright magnet, with bold text overlay: \"FLOATING TRAIN?\"",
       "confidence_score": 87
     },
     "backup_topics": [
       {
-        "topic": "The hidden sound of the universe \u2013 why space isn\u2019t silent",
-        "hook": "Space is louder than you think \u2013 hear the universe\u2019s secret song!",
-        "script_direction": "Open with a low\u2011frequency hum recorded by a space telescope, then explain how plasma waves create sound\u2011like vibrations. Use simple analogies (e.g., musical instruments) and end with a visual of the spectrogram."
+        "topic": "Why the Sky Turns Green Before a Tornado",
+        "hook": "Ever wondered why the sky sometimes looks like a traffic light?",
+        "script_direction": "Show a storm\u2011cloud timelapse turning green, then explain light\u2011scattering and hail size, finish with a quick safety tip."
       },
       {
-        "topic": "How a simple magnet can levitate a frog \u2013 the science of diamagnetism",
-        "hook": "Watch a frog float in mid\u2011air with just a magnet!",
-        "script_direction": "Show the levitating frog experiment, pause for a 2\u2011second freeze\u2011frame, then break down diamagnetism with quick graphics. Conclude with a \u201cTry this at home (safely)!\u201d teaser."
+        "topic": "Fast Radio Bursts \u2013 The Universe\u2019s Shortest, Loudest Mystery",
+        "hook": "A cosmic ping that lasts a millisecond\u2014what is the universe shouting at us?",
+        "script_direction": "Flash a visual of radio telescope data, then summarize the leading theories (magnetars, alien tech) in two punchy sentences, close with a \u201cWhat do you think?\u201d prompt."
       }
     ],
     "strategic_recommendations": [
-      "Insert a bold visual hook (animation or live demo) within the first 3 seconds of every short; test two variants A/B to see which retains viewers longer.",
-      "Revise titles to include a clear promise and a curiosity gap, e.g., \"How ___ Can ___ in ___ Seconds\" and keep them under 60 characters for mobile readability.",
-      "Batch\u2011produce 3\u20115 shorts per week using the proven hook\u2011style (shock claim + quick demo) and schedule releases during peak Shorts traffic (12\u202fpm\u20133\u202fpm EST)."
+      "Begin every short with a question or impossible\u2011looking visual within the first 2 seconds to boost CTR and retention.",
+      "Invest in quick\u2011capture footage or high\u2011quality stock clips that showcase the phenomenon (levitation, green sky, FRB signal) rather than static images.",
+      "Add a 3\u2011second \u201cWhat if\u2026\u201d teaser in the title (e.g., \"What if\u2026\") to align with the hook style that\u2019s driving the highest views per day."
     ]
   }
 }

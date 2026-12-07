@@ -15026,6 +15026,20 @@
       "description": "A frozen paperclip looks like a superconductor—myth or breakthrough? The answer is still hidden.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 47,
       "thumbnail": "https://i.ytimg.com/vi/RPJ46zGecLg/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.0402,
+      "rrp_hook": 0.3165,
+      "rrp_all": 0.4538,
+      "rrp_thirds": [
+        0.2973,
+        0.4438,
+        0.6117
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 44.6,
+      "points": 100,
+      "fetched_at": "2026-12-07T03:49:09.607736+00:00"
     }
   },
   {
@@ -15076,6 +15090,31 @@
     "hook_score": 5,
     "word_count": 94,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261206_032714_how_it_works_36_how_a_magnet_makes_a_frog_float_th.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "0uvSvZbEv9E",
+    "title": "UNSOLVED #79 | 🚀 The Millisecond Cosmic Ping Nobody Can Explain",
+    "uploaded_at": "2026-12-07T03:48:53.753435+00:00",
+    "hook": "A cosmic ping blazes across space for just a millisecond—what is the universe shouting?",
+    "script": "In 2007 a radio dish caught a burst of energy brighter than a galaxy, yet it vanished in the blink of an eye. Since then dozens of these millisecond flashes have been catalogued, each arriving from billions of light‑years away with no repeat pattern. Some scientists blame magnetized neutron stars ripping their crust, while others suggest ultra‑advanced alien beacons. Every model matches one clue but fails another, leaving the source shrouded in static. So, who—or what—holds the microphone in the cosmic dark?",
+    "topic": "Fast Radio Bursts – the Universe’s briefest scream",
+    "tags": [
+      "fast radio bursts",
+      "FRB",
+      "space mystery",
+      "magnetar",
+      "extraterrestrial"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 79,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "videos",
+    "hook_score": 7,
+    "word_count": 82,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261207_034611_unsolved_79_the_millisecond_cosmic_ping_nobody_can.mp4",
     "stats_fetched": false
   }
 ]

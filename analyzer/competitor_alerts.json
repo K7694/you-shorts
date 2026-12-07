@@ -1,18 +1,18 @@
 {
-  "checked": "2026-12-06T03:27:08.719486",
+  "checked": "2026-12-07T03:46:06.197455",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "wD6PIkC2mBg",
-      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+      "id": "7ho6vc1HCuE",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-05T17:30:13Z",
-      "views": 19176,
-      "likes": 490,
-      "comments": 16,
-      "engagement_rate": 2.639,
-      "views_per_day": 19176,
+      "published": "2026-12-06T13:00:30Z",
+      "views": 22801,
+      "likes": 393,
+      "comments": 15,
+      "engagement_rate": 1.789,
+      "views_per_day": 22801,
       "tags": [
         "computers",
         "computerphile",
@@ -20,8 +20,8 @@
         "science"
       ],
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
-      "duration_secs": 37,
-      "thumbnail": "https://i.ytimg.com/vi/wD6PIkC2mBg/hqdefault.jpg"
+      "duration_secs": 27,
+      "thumbnail": "https://i.ytimg.com/vi/7ho6vc1HCuE/hqdefault.jpg"
     }
   ]
 }
