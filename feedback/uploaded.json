@@ -15065,7 +15065,52 @@
     "hook_score": 8,
     "word_count": 93,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261205_034733_how_it_works_35_the_2000yearold_computer_that_pred.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "EnsYaGSRq_o",
+      "title": "HOW IT WORKS #35 | ⚙️ The 2,000‑Year‑Old Computer That Predicted the Stars",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-05T03:50:06Z",
+      "views": 909,
+      "likes": 9,
+      "comments": 0,
+      "engagement_rate": 0.99,
+      "views_per_day": 303,
+      "tags": [
+        "Antikythera",
+        "ancient technology",
+        "curiosity",
+        "did you know",
+        "facts",
+        "gear mechanism",
+        "history mystery",
+        "lost inventions",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "Inside a rusted bronze box lies a gear‑driven universe. Discover how the Antikythera Mechanism works.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 36,
+      "thumbnail": "https://i.ytimg.com/vi/EnsYaGSRq_o/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.3159,
+      "rrp_hook": 0.5311,
+      "rrp_all": 0.5551,
+      "rrp_thirds": [
+        0.4884,
+        0.4982,
+        0.6704
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 40.2,
+      "points": 100,
+      "fetched_at": "2026-12-08T07:53:25.399621+00:00"
+    }
   },
   {
     "id": "uwAVJ_ybLcs",
@@ -15090,7 +15135,38 @@
     "hook_score": 5,
     "word_count": 94,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261206_032714_how_it_works_36_how_a_magnet_makes_a_frog_float_th.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "uwAVJ_ybLcs",
+      "title": "HOW IT WORKS #36 | 🧲 How a Magnet Makes a Frog Float – The Hidden Power of Diamagnetism",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-06T03:29:41Z",
+      "views": 560,
+      "likes": 2,
+      "comments": 0,
+      "engagement_rate": 0.357,
+      "views_per_day": 280,
+      "tags": [
+        "curiosity",
+        "diamagnetism",
+        "did you know",
+        "facts",
+        "frog experiment",
+        "magnet levitation",
+        "mindblown",
+        "physics",
+        "physics trick",
+        "science",
+        "science short",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "Watch a frog hover with a magnet and learn the real science behind diamagnetism in 35 seconds.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 40,
+      "thumbnail": "https://i.ytimg.com/vi/uwAVJ_ybLcs/hqdefault.jpg"
+    }
   },
   {
     "id": "0uvSvZbEv9E",
@@ -15115,6 +15191,31 @@
     "hook_score": 7,
     "word_count": 82,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261207_034611_unsolved_79_the_millisecond_cosmic_ping_nobody_can.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "7C8gOjhFW1s",
+    "title": "HOW IT WORKS #37 | 🔬 The Secret Tunnel That Powers Every LED",
+    "uploaded_at": "2026-12-08T07:53:12.256900+00:00",
+    "hook": "A single atom can leap through an invisible wall and light up your room.",
+    "script": "Inside every LED, electrons sit in a semiconductor valley, blocked by a tiny energy barrier. When voltage forces them, they don’t climb over the barrier—they vanish on one side and instantly reappear on the other, a quantum tunnel. This sudden jump releases a photon, a burst of light that escapes the chip. The barrier is so thin that billions of electrons tunnel each second, turning a silent chip into a brilliant beacon. So the glow you see isn’t a spark, it’s particles cheating physics at the smallest scale.",
+    "topic": "Quantum tunneling that makes a LED glow",
+    "tags": [
+      "LED",
+      "quantum tunneling",
+      "physics",
+      "light",
+      "technology"
+    ],
+    "affiliate_program": "",
+    "archetype": "how_does_it_work",
+    "series": "HOW IT WORKS",
+    "episode": 37,
+    "voice": "en-US-BrianMultilingualNeural",
+    "visual_variant": "photos",
+    "hook_score": 9,
+    "word_count": 88,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261208_075113_how_it_works_37_the_secret_tunnel_that_powers_ever.mp4",
     "stats_fetched": false
   }
 ]
