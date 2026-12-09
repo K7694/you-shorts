@@ -15166,6 +15166,20 @@
       "description": "Watch a frog hover with a magnet and learn the real science behind diamagnetism in 35 seconds.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 40,
       "thumbnail": "https://i.ytimg.com/vi/uwAVJ_ybLcs/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.1373,
+      "rrp_hook": 0.4208,
+      "rrp_all": 0.5537,
+      "rrp_thirds": [
+        0.4128,
+        0.491,
+        0.7467
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 40.6,
+      "points": 100,
+      "fetched_at": "2026-12-09T07:06:18.099918+00:00"
     }
   },
   {
@@ -15191,7 +15205,38 @@
     "hook_score": 7,
     "word_count": 82,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261207_034611_unsolved_79_the_millisecond_cosmic_ping_nobody_can.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "0uvSvZbEv9E",
+      "title": "UNSOLVED #79 | 🚀 The Millisecond Cosmic Ping Nobody Can Explain",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-07T03:49:21Z",
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate": 0.0,
+      "views_per_day": 3,
+      "tags": [
+        "FRB",
+        "curiosity",
+        "did you know",
+        "extraterrestrial",
+        "facts",
+        "fast radio bursts",
+        "magnetar",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "space mystery",
+        "universe"
+      ],
+      "description": "A flash of radio louder than a galaxy lasts a heartbeat. Magnetars? Aliens? The mystery deepens.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 34,
+      "thumbnail": "https://i.ytimg.com/vi/0uvSvZbEv9E/hqdefault.jpg"
+    }
   },
   {
     "id": "7C8gOjhFW1s",
@@ -15216,6 +15261,31 @@
     "hook_score": 9,
     "word_count": 88,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261208_075113_how_it_works_37_the_secret_tunnel_that_powers_ever.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "tI2WMpA2i8Y",
+    "title": "HOW IT WORKS #38 | 🌀 Saturn’s Hexagon: The Cosmic Puzzle Explained!",
+    "uploaded_at": "2026-12-09T07:05:56.768341+00:00",
+    "hook": "A six‑sided storm on Saturn is more than a pretty pattern—here’s why!",
+    "script": "A six‑sided storm on Saturn is more than a pretty pattern—here’s why! At 80,000 km up, a 320 m/s eastward jet carves a rigid wave that favors a hexagon instead of a circle. Laboratory experiments show rotating fluids form polygonal standing waves when the flow speed hits a sweet spot, locking the edges. Saturn’s deep atmosphere supplies that exact speed, and the planet’s rapid 10‑hour rotation keeps the shape frozen in place. The result: a perfect, eternal six‑sided vortex swirling forever at the pole.",
+    "topic": "Saturn's hexagonal north‑pole storm",
+    "tags": [
+      "Saturn",
+      "hexagon storm",
+      "planetary science",
+      "fluid dynamics",
+      "space mystery"
+    ],
+    "affiliate_program": "",
+    "archetype": "how_does_it_work",
+    "series": "HOW IT WORKS",
+    "episode": 38,
+    "voice": "en-US-BrianMultilingualNeural",
+    "visual_variant": "videos",
+    "hook_score": 5,
+    "word_count": 84,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261209_070404_how_it_works_38_saturns_hexagon_the_cosmic_puzzle_.mp4",
     "stats_fetched": false
   }
 ]
