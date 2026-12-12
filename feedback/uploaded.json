@@ -15361,6 +15361,20 @@
       "description": "Discover why Saturn’s north‑pole storm stays a flawless hexagon—fluid dynamics meets planetary power.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 34,
       "thumbnail": "https://i.ytimg.com/vi/tI2WMpA2i8Y/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.4824,
+      "rrp_hook": 0.5514,
+      "rrp_all": 0.638,
+      "rrp_thirds": [
+        0.5117,
+        0.5236,
+        0.8695
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 36.6,
+      "points": 100,
+      "fetched_at": "2026-12-12T11:59:54.332303+00:00"
     }
   },
   {
@@ -15386,7 +15400,38 @@
     "hook_score": 9,
     "word_count": 78,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261210_104447_mind_bender_14_the_secret_first_digital_photo_from.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "BNRfH-qQ-10",
+      "title": "MIND BENDER #14 | 🚀 The Secret First Digital Photo From Space 🌌",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-10T10:47:31Z",
+      "views": 63,
+      "likes": 4,
+      "comments": 0,
+      "engagement_rate": 6.349,
+      "views_per_day": 32,
+      "tags": [
+        "NASA",
+        "curiosity",
+        "did you know",
+        "digital camera",
+        "facts",
+        "invention",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "space history",
+        "technology",
+        "universe"
+      ],
+      "description": "A hidden sensor on a 1960s satellite took the world’s first digital picture, birthing the camera era.\n\n📺 MIND BENDER — A fact that breaks your brain, daily.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 31,
+      "thumbnail": "https://i.ytimg.com/vi/BNRfH-qQ-10/hqdefault.jpg"
+    }
   },
   {
     "id": "I5rpRGYycOw",
@@ -15411,6 +15456,31 @@
     "hook_score": 9,
     "word_count": 96,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261211_114543_unsolved_80_venus_spins_backward_the_cosmic_myster.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "yYBSqJR_Iko",
+    "title": "UNSOLVED #81 | ⚡️ 3‑Second Solar Flare That Could Obliterate a City 🌞",
+    "uploaded_at": "2026-12-12T11:59:34.558351+00:00",
+    "hook": "A three‑second flash from the Sun could melt a whole city.",
+    "script": "A three‑second flash from the Sun could melt a whole city. A massive solar flare launches a cloud of charged particles—a coronal mass ejection—hurtling toward Earth at millions of kilometers per hour. As the CME slams into our magnetosphere, it twists magnetic field lines, inducing electric currents that surge through power lines like a giant transformer. In 1859 the Carrington Event sparked fires, knocked out telegraphs, and lit the night sky for weeks; a similar burst today could overload transformers, black out millions, and fry a metropolis in moments. The question remains: could a fleeting burst of light truly erase a city before we even see it?",
+    "topic": "Solar flare's instant city‑wide destruction",
+    "tags": [
+      "solar flare",
+      "coronal mass ejection",
+      "Carrington Event",
+      "geomagnetic storm",
+      "power grid"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 81,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "photos",
+    "hook_score": 6,
+    "word_count": 107,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261212_115752_unsolved_81_3second_solar_flare_that_could_obliter.mp4",
     "stats_fetched": false
   }
 ]

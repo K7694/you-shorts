@@ -1,5 +1,43 @@
 {
-  "checked": "2026-12-11T11:45:38.048658",
+  "checked": "2026-12-12T11:57:46.202624",
   "threshold": 5000,
-  "alerts": []
+  "alerts": [
+    {
+      "id": "-mv11Y4VGIU",
+      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
+      "channel": "Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "published": "2026-12-11T13:00:14Z",
+      "views": 15711,
+      "likes": 275,
+      "comments": 6,
+      "engagement_rate": 1.789,
+      "views_per_day": 15711,
+      "tags": [
+        "computers",
+        "computerphile",
+        "computer",
+        "science"
+      ],
+      "description": "See why memory safety isn't enough in the full video.\n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis v",
+      "duration_secs": 64,
+      "thumbnail": "https://i.ytimg.com/vi/-mv11Y4VGIU/hqdefault.jpg"
+    },
+    {
+      "id": "jt0tjfJuZi0",
+      "title": "How many continents are there?",
+      "channel": "SciShow",
+      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
+      "published": "2026-12-11T19:32:40Z",
+      "views": 26775,
+      "likes": 992,
+      "comments": 136,
+      "engagement_rate": 4.213,
+      "views_per_day": 26775,
+      "tags": [],
+      "description": "Hint: if you said 7... mmmmmmmmm kind of? \nActually, nobody agrees on this one. \n\nWatch the full video to find out why.",
+      "duration_secs": 63,
+      "thumbnail": "https://i.ytimg.com/vi/jt0tjfJuZi0/hqdefault.jpg"
+    }
+  ]
 }
