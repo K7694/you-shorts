@@ -1,43 +1,27 @@
 {
-  "checked": "2026-12-12T11:57:46.202624",
+  "checked": "2026-12-13T09:45:20.312194",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "-mv11Y4VGIU",
-      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
+      "id": "4PvhuZ7l758",
+      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-11T13:00:14Z",
-      "views": 15711,
-      "likes": 275,
-      "comments": 6,
-      "engagement_rate": 1.789,
-      "views_per_day": 15711,
+      "published": "2026-12-12T14:00:20Z",
+      "views": 9054,
+      "likes": 130,
+      "comments": 3,
+      "engagement_rate": 1.469,
+      "views_per_day": 9054,
       "tags": [
         "computers",
         "computerphile",
         "computer",
         "science"
       ],
-      "description": "See why memory safety isn't enough in the full video.\n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis v",
-      "duration_secs": 64,
-      "thumbnail": "https://i.ytimg.com/vi/-mv11Y4VGIU/hqdefault.jpg"
-    },
-    {
-      "id": "jt0tjfJuZi0",
-      "title": "How many continents are there?",
-      "channel": "SciShow",
-      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "published": "2026-12-11T19:32:40Z",
-      "views": 26775,
-      "likes": 992,
-      "comments": 136,
-      "engagement_rate": 4.213,
-      "views_per_day": 26775,
-      "tags": [],
-      "description": "Hint: if you said 7... mmmmmmmmm kind of? \nActually, nobody agrees on this one. \n\nWatch the full video to find out why.",
-      "duration_secs": 63,
-      "thumbnail": "https://i.ytimg.com/vi/jt0tjfJuZi0/hqdefault.jpg"
+      "description": "See how this RCE works in the full video.\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More ",
+      "duration_secs": 36,
+      "thumbnail": "https://i.ytimg.com/vi/4PvhuZ7l758/hqdefault.jpg"
     }
   ]
 }
