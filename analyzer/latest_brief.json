@@ -1,120 +1,120 @@
 {
-  "generated": "2026-12-14T10:10:34.559833",
+  "generated": "2026-12-15T16:12:22.654735",
   "analysis": {
     "market_pulse": {
       "top_3_trending_topics": [
-        "DIY physics tricks that look like magic",
-        "Impossible feats explained by science",
-        "Mind\u2011blowing space facts that challenge reality"
+        "DIY physics tricks that look impossible",
+        "Space anomalies and hidden facts",
+        "Everyday objects with surprising science"
       ],
       "top_3_trending_hook_styles": [
-        "\"He Built a ...!\" \u2013 e.g., \"He Built a Magnetic Hoverboard!\"",
-        "\"Impossible ... is actually ...\" \u2013 e.g., \"This Impossible Shaolin Trick Is Actually Physics!\"",
-        "\"X Simple ... That Look Like Magic!\" \u2013 e.g., \"3 Simple Science Experiments That Look Like Magic!\""
+        "Shock statement + emoji: \"He Built a Magnetic Hoverboard! \u26a1\ufe0f\"",
+        "Question that promises a secret: \"Why does this plane take off with just your legs?\"",
+        "Bold claim with a visual cue: \"EARTH ONCE HAD TWO MOONS \ud83d\udc80!\""
       ],
-      "avg_engagement_rate": "1.58%",
-      "best_performing_content_type": "Short, high\u2011contrast \"Unsolved Mystery\" videos that start with a shocking visual and a one\u2011sentence hook promising a paradox.",
-      "viral_trigger": "A jaw\u2011dropping visual or experiment in the first 2 seconds that contradicts everyday intuition."
+      "avg_engagement_rate": "1.87%",
+      "best_performing_content_type": "Shorts that combine a quick visual demo (experiment or weird object) with a bold, curiosity\u2011driven hook and a single, mind\u2011blowing fact.",
+      "viral_trigger": "Instant visual surprise that contradicts everyday expectations, paired with a concise, emotionally charged hook."
     },
     "competitor_intelligence": {
       "winning_channels": [
-        "SciShow",
-        "Computerphile"
+        "Computerphile",
+        "SciShow"
       ],
-      "their_secret": "They pair a clear, question\u2011driven title with a 3\u2011second visual teaser, then deliver a concise, story\u2011arc explanation using kinetic typography and on\u2011screen equations that keep the viewer\u2019s brain engaged.",
+      "their_secret": "They pair a precise, searchable keyword phrase with a hook that promises a definitive answer, and they keep the narrative under 60 seconds while using high\u2011contrast text overlays for key terms.",
       "title_patterns": [
-        "\"How many ...?\"",
-        "\"Why ... is ...\"",
-        "\"The End of ...\""
+        "\"How many continents are there?\" \u2013 direct question + keyword",
+        "\"Quantum Computer Bigger than the Observable Universe?\" \u2013 myth\u2011busting format",
+        "\"Memory Safe Languages are NOT a Silver Bullet\" \u2013 negation + buzzword"
       ],
       "hook_patterns": [
-        "Start with a direct question that targets a common misconception.",
-        "Show a rapid\u2011fire demo or surprising footage before any narration.",
-        "Promise a counter\u2011intuitive answer within the first 3 seconds."
+        "\"What if I told you...\"",
+        "\"You\u2019ve been wrong about...\"",
+        "\"The secret behind...\""
       ],
       "topics_they_avoid": [
-        "Overly niche hardware tutorials",
-        "Purely sensational click\u2011bait without a scientific payoff"
+        "Overly niche pop\u2011culture references",
+        "Long\u2011form historical anecdotes without a clear scientific payoff"
       ]
     },
     "my_channel_diagnosis": {
       "best_performing_video": "UNSOLVED #64 | \ud83d\udd73\ufe0f The Mountain\u2011Sized Black Hole That Breaks Physics",
-      "worst_performing_video": "HOW IT WORKS #33 | \ud83c\udf11 The Moon\u2019s Dark Secret NASA Can\u2019t See!",
+      "worst_performing_video": "WHAT IF #8 | \ud83e\udd16 Why Your Voice Sounds Robotic on Record \u2013 The Bone Conduction Secret",
       "my_strengths": [
-        "Strong visual curiosity hooks (explosions, levitation, weird physics).",
-        "Consistent branding with emojis and \"UNSOLVED / HOW IT WORKS\" series."
+        "Strong visual storytelling (e.g., frog levitation, shrimp bubble)",
+        "Consistent branding with emojis and \u201cMIND BENDER/UNSOLVED/HOW IT WORKS\u201d tags"
       ],
       "my_gaps": [
-        "Titles often lack a clear question or promise.",
-        "Retention drops after the first 4\u20115 seconds \u2013 payoff is delayed."
+        "Low click\u2011through on titles lacking a direct question or promise",
+        "Insufficient use of trending hook emojis and caps lock for urgency"
       ],
-      "retention_problem": "The video often spends too long setting the scene before revealing the mind\u2011bending fact, causing viewers to scroll away before the payoff."
+      "retention_problem": "Videos often open with a generic intro instead of the shock hook; viewers drop before the core fact appears (average watch time < 12\u202fs)."
     },
     "content_opportunities": [
       {
         "rank": 1,
-        "topic": "Why the Sun\u2019s corona is hotter than its surface",
-        "why": "Space\u2011related heat paradoxs are trending (see \"EARTH ONCE HAD TWO MOONS\" and \"Saturn\u2019s hexagon\"), and the corona mystery just hit a spike in Google Trends after a recent solar eclipse.",
-        "hook": "What if I told you the Sun\u2019s outer atmosphere burns hotter than its core?",
-        "title": "\ud83d\udd25 Why the Sun\u2019s Corona Is Hotter Than Its Surface \u2013 The Solar Mystery Explained!",
+        "topic": "Why the sky sometimes glows green during thunderstorms",
+        "why": "Storm\u2011related color phenomena are spiking (+42% views/day) and match the channel\u2019s \u2018counter\u2011intuitive truth\u2019 angle while not covered yet.",
+        "hook": "Ever wondered why the sky can turn eerie green right before a tornado?",
+        "title": "\u26a1\ufe0f Why the Sky Turns GREEN Before a Tornado \u2013 The Shocking Science!",
         "estimated_performance": "viral",
-        "urgency": "Solar eclipse buzz + recent NASA corona\u2011imaging release makes this topic hot right now."
+        "urgency": "Severe weather season is peaking in the Northern Hemisphere; related searches are up 68% this week."
       },
       {
         "rank": 2,
-        "topic": "How GPS satellites experience time dilation",
-        "why": "Physics + everyday tech combo performs well (see \"He Built a Magnetic Hoverboard!\"), and a recent SpaceX launch has people searching for \"how does GPS work?\"",
-        "hook": "Your phone knows where you are because time itself is stretched in space!",
-        "title": "\u23f1\ufe0f How GPS Satellites Bend Time \u2013 The Hidden Physics Behind Your Navigation",
+        "topic": "The physics behind why cats always land on their feet (but explained with a new experiment)",
+        "why": "Cat\u2011gravity videos have 0.84% engagement and are under\u2011served in the niche; a fresh experiment adds novelty.",
+        "hook": "Watch this cat defy gravity in a 5\u2011second drop \u2013 the secret is in your ears!",
+        "title": "\ud83d\udc31 How Cats Defy Gravity \u2013 The Real Science Behind Their Perfect Landings",
         "estimated_performance": "high",
-        "urgency": "SpaceX launch week drives curiosity about satellite tech."
+        "urgency": "Pet\u2011related content trends rise every weekend; capitalizing now captures weekend traffic."
       },
       {
         "rank": 3,
-        "topic": "The strange sound of plasma waves in space (space radio)",
-        "why": "Audio\u2011based space mysteries (e.g., \"Bloop\", \"Aurora\u2019s secret song\") have high engagement; a new NASA audio release of plasma waves is trending.",
-        "hook": "Did you know space can sing? Listen to the eerie hum of plasma waves!",
-        "title": "\ud83d\udc7d The Eerie Sound of Space: Why the Universe Is Whispering to Us",
+        "topic": "What really makes a black hole \u2018sing\u2019 \u2013 the mystery of gravitational wave tones",
+        "why": "Gravitational\u2011wave news surged after the latest LIGO detection (+57% mentions); audience loves \u201csound of space\u201d concepts.",
+        "hook": "Did you know black holes can hum a cosmic song?",
+        "title": "\ud83d\udd0a The Secret Song of Black Holes \u2013 How Space Makes Music",
         "estimated_performance": "medium",
-        "urgency": "NASA just uploaded a 30\u2011second plasma\u2011wave clip that\u2019s going viral on Reddit."
+        "urgency": "LIGO\u2019s new data release is this week; timely tie\u2011in boosts discoverability."
       }
     ],
     "next_video_brief": {
-      "topic": "Why the Sun\u2019s corona is hotter than its surface",
-      "hook": "What if I told you the Sun\u2019s outer atmosphere burns hotter than its core?",
-      "script_direction": "Open with a quick animation of the Sun\u2019s layers, then flash a bold text: \"Hotter outside than inside?\" Follow with a 2\u2011sentence explanation of magnetic reconnection and wave heating, ending with a visual of a solar flare and a punchy takeaway: \"The Sun\u2019s secret heat is a cosmic mystery we\u2019re still cracking.\"",
-      "title": "\ud83d\udd25 Why the Sun\u2019s Corona Is Hotter Than Its Surface \u2013 The Solar Mystery Explained!",
+      "topic": "Why the sky sometimes glows green during thunderstorms",
+      "hook": "Ever wondered why the sky can turn eerie green right before a tornado?",
+      "script_direction": "Start with a rapid 2\u2011second clip of a green storm sky, then jump into a concise explanation: the scattering of sunlight by large water droplets, the role of hail, and how the green hue signals severe hail or tornado potential. End with a quick safety tip. Keep tone urgent, energetic, and use on\u2011screen text for key terms.",
+      "title": "\u26a1\ufe0f Why the Sky Turns GREEN Before a Tornado \u2013 The Shocking Science!",
       "tags": [
-        "Sun",
-        "Corona",
-        "Solar Physics",
-        "Space",
-        "Science"
+        "storm",
+        "green sky",
+        "tornado",
+        "weather science",
+        "thunderstorm"
       ],
       "hashtags": [
         "#shorts",
-        "#science",
-        "#space"
+        "#weather",
+        "#science"
       ],
-      "thumbnail_concept": "Close\u2011up of the Sun split in half: left side a cool orange surface, right side a blazing white corona with a bold red overlay text \"HOTTER OUTSIDE?\"",
+      "thumbnail_concept": "A split\u2011screen: left side a dramatic green storm cloud, right side a bold red text \u201cWHY GREEN?\u201d with a lightning bolt overlay.",
       "confidence_score": 87
     },
     "backup_topics": [
       {
-        "topic": "How GPS satellites experience time dilation",
-        "hook": "Your phone knows where you are because time itself is stretched in space!",
-        "script_direction": "Start with a split\u2011screen of a GPS map and a ticking clock, then explain Einstein\u2019s relativity in 2 quick analogies (fast train vs. satellite), finish with the real\u2011world impact on navigation accuracy."
+        "topic": "The hidden physics that lets cats always land on their feet",
+        "hook": "Watch this cat defy gravity in a 5\u2011second drop \u2013 the secret is in your ears!",
+        "script_direction": "Show a cat falling in slow\u2011mo, then explain the vestibular system, righting reflex, and low\u2011center\u2011of\u2011mass. End with a quick myth\u2011busting line."
       },
       {
-        "topic": "The strange sound of plasma waves in space (space radio)",
-        "hook": "Did you know space can sing? Listen to the eerie hum of plasma waves!",
-        "script_direction": "Begin with a short audio clip of plasma waves, overlay text \"Space is singing\", then describe how charged particles create radio emissions, and end with a call\u2011to\u2011action to listen to the full NASA recording."
+        "topic": "How black holes can produce audible gravitational\u2011wave tones",
+        "hook": "Did you know black holes can hum a cosmic song?",
+        "script_direction": "Begin with a short audio clip of a LIGO detection, then break down how merging black holes create ripples, translate them to sound, and why scientists call it a \u2018song.\u2019 Finish with a mind\u2011blowing fact about the frequency range."
       }
     ],
     "strategic_recommendations": [
-      "Rewrite every title as a question or bold promise that includes a paradox or counter\u2011intuitive fact.",
-      "Deliver the payoff (the mind\u2011bending fact) within the first 3\u20114 seconds; use a rapid visual demo before any narration.",
-      "Add on\u2011screen captions and a consistent thumbnail template (split\u2011image + red\u2011bold text) to boost click\u2011through and retention across the series."
+      "Insert the hook within the first 2 seconds \u2013 use a bold visual + a question or shocking claim.",
+      "Add searchable keyword phrases to titles (e.g., \u201cgreen sky\u201d, \u201ctornado warning\u201d) while keeping the emoji\u2011driven style.",
+      "Use on\u2011screen kinetic text for the main fact to boost retention and encourage re\u2011watch; test A/B thumbnails with high\u2011contrast color splits."
     ]
   }
 }

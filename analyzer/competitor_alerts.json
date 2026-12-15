@@ -1,27 +1,5 @@
 {
-  "checked": "2026-12-14T10:10:28.779460",
+  "checked": "2026-12-15T16:12:17.229820",
   "threshold": 5000,
-  "alerts": [
-    {
-      "id": "aFuxCaSKZKo",
-      "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
-      "channel": "Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-13T14:00:01Z",
-      "views": 16255,
-      "likes": 349,
-      "comments": 5,
-      "engagement_rate": 2.178,
-      "views_per_day": 16255,
-      "tags": [
-        "computers",
-        "computerphile",
-        "computer",
-        "science"
-      ],
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.bradyharanblog.com",
-      "duration_secs": 51,
-      "thumbnail": "https://i.ytimg.com/vi/aFuxCaSKZKo/hqdefault.jpg"
-    }
-  ]
+  "alerts": []
 }
