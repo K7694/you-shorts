@@ -1,27 +1,27 @@
 {
-  "checked": "2026-12-18T01:42:59.983113",
+  "checked": "2026-12-19T01:37:12.481003",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "n5QVWukzzMM",
-      "title": "The \"Heisen-bug\" Mystery - Computerphile",
+      "id": "EHzi9AIwm7I",
+      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-17T13:00:19Z",
-      "views": 12641,
-      "likes": 345,
-      "comments": 17,
-      "engagement_rate": 2.864,
-      "views_per_day": 12641,
+      "published": "2026-12-18T15:30:28Z",
+      "views": 9929,
+      "likes": 167,
+      "comments": 10,
+      "engagement_rate": 1.783,
+      "views_per_day": 9929,
       "tags": [
         "computers",
         "computerphile",
         "computer",
         "science"
       ],
-      "description": "Heisenbug is where debugging a piece of code affects the running of that code. \n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and ed",
-      "duration_secs": 60,
-      "thumbnail": "https://i.ytimg.com/vi/n5QVWukzzMM/hqdefault.jpg"
+      "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA \n\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://j",
+      "duration_secs": 47,
+      "thumbnail": "https://i.ytimg.com/vi/EHzi9AIwm7I/hqdefault.jpg"
     }
   ]
 }

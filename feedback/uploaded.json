@@ -13939,6 +13939,20 @@
       "description": "The brain's secret switch erases dreams in an instant—discover the mystery and a tip to remember them.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 30,
       "thumbnail": "https://i.ytimg.com/vi/FHL7IQ1g0Aw/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.2,
+      "rrp_hook": 0.4741,
+      "rrp_all": 0.6128,
+      "rrp_thirds": [
+        0.4389,
+        0.49,
+        0.8992
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 33.4,
+      "points": 100,
+      "fetched_at": "2026-12-19T01:39:24.343173+00:00"
     }
   },
   {
@@ -15765,6 +15779,20 @@
       "description": "A green sky before a tornado—science explains the hue, but the mystery lingers. Stay safe!\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 30,
       "thumbnail": "https://i.ytimg.com/vi/xbc3rC_57JA/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.2049,
+      "rrp_hook": 0.4612,
+      "rrp_all": 0.5148,
+      "rrp_thirds": [
+        0.3755,
+        0.4083,
+        0.7496
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 35.4,
+      "points": 100,
+      "fetched_at": "2026-12-19T01:39:25.807480+00:00"
     }
   },
   {
@@ -15821,6 +15849,20 @@
       "description": "Discover how merging black holes turn spacetime ripples into audible music and why scientists call it a cosmic song.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 37,
       "thumbnail": "https://i.ytimg.com/vi/Xt7DXd8l0Bk/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.1791,
+      "rrp_hook": 0.4592,
+      "rrp_all": 0.526,
+      "rrp_thirds": [
+        0.419,
+        0.4552,
+        0.6942
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 42.6,
+      "points": 100,
+      "fetched_at": "2026-12-19T01:39:26.049787+00:00"
     }
   },
   {
@@ -15871,6 +15913,31 @@
     "hook_score": 5,
     "word_count": 95,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261218_014306_unsolved_84_fork_in_a_microwave_mini_plasma_ball_t.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "ZKuEStXQK7M",
+    "title": "UNSOLVED #85 | 🍌 Your Banana is a Mini Nuclear Reactor! 🌟",
+    "uploaded_at": "2026-12-19T01:39:02.764504+00:00",
+    "hook": "Your morning banana is a tiny nuclear reactor.",
+    "script": "Your morning banana is a tiny nuclear reactor. Inside each fruit, potassium‑40 atoms constantly decay, releasing a silent burst of beta particles and gamma rays—natural radiation you can’t see. A single banana gives off about 0.1 microsieverts—just a few seconds of Wi‑Fi—but that tiny burst is still detectable on a Geiger counter. To reach a lethal dose you’d need to eat ten million of them, a mountain of fruit that would collapse under its own weight. So the mystery remains: why does such an everyday snack quietly harbor a piece of the atom’s heart?",
+    "topic": "Why bananas are naturally radioactive",
+    "tags": [
+      "banana radiation",
+      "potassium-40",
+      "radioactivity",
+      "science facts",
+      "unsolved mystery"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 85,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "videos",
+    "hook_score": 8,
+    "word_count": 94,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261219_013717_unsolved_85_your_banana_is_a_mini_nuclear_reactor.mp4",
     "stats_fetched": false
   }
 ]
