@@ -1,27 +1,5 @@
 {
-  "checked": "2026-12-19T01:37:12.481003",
+  "checked": "2026-12-20T01:23:25.422647",
   "threshold": 5000,
-  "alerts": [
-    {
-      "id": "EHzi9AIwm7I",
-      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
-      "channel": "Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-18T15:30:28Z",
-      "views": 9929,
-      "likes": 167,
-      "comments": 10,
-      "engagement_rate": 1.783,
-      "views_per_day": 9929,
-      "tags": [
-        "computers",
-        "computerphile",
-        "computer",
-        "science"
-      ],
-      "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA \n\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://j",
-      "duration_secs": 47,
-      "thumbnail": "https://i.ytimg.com/vi/EHzi9AIwm7I/hqdefault.jpg"
-    }
-  ]
+  "alerts": []
 }
