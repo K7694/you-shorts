@@ -16028,7 +16028,52 @@
     "hook_score": 8,
     "word_count": 94,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261219_013717_unsolved_85_your_banana_is_a_mini_nuclear_reactor.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "ZKuEStXQK7M",
+      "title": "UNSOLVED #85 | 🍌 Your Banana is a Mini Nuclear Reactor! 🌟",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-19T01:39:21Z",
+      "views": 59,
+      "likes": 1,
+      "comments": 0,
+      "engagement_rate": 1.695,
+      "views_per_day": 20,
+      "tags": [
+        "banana radiation",
+        "curiosity",
+        "did you know",
+        "facts",
+        "mindblown",
+        "physics",
+        "potassium-40",
+        "radioactivity",
+        "science",
+        "science facts",
+        "shorts",
+        "space",
+        "universe",
+        "unsolved mystery"
+      ],
+      "description": "A single banana glows with natural radiation—find out the eerie reason behind it.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 38,
+      "thumbnail": "https://i.ytimg.com/vi/ZKuEStXQK7M/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.042,
+      "rrp_hook": 0.2735,
+      "rrp_all": 0.1183,
+      "rrp_thirds": [
+        0.1367,
+        0.0519,
+        0.1616
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 40.6,
+      "points": 100,
+      "fetched_at": "2026-12-22T03:32:05.775071+00:00"
+    }
   },
   {
     "id": "ncg6C617usQ",
@@ -16053,7 +16098,37 @@
     "hook_score": 6,
     "word_count": 91,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261220_012330_what_if_12_one_grain_of_graphene_stops_a_bullet_th.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "ncg6C617usQ",
+      "title": "WHAT IF #12 | 🔬 One Grain of Graphene Stops a Bullet – The Tiny Shield",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-20T01:25:35Z",
+      "views": 1134,
+      "likes": 12,
+      "comments": 0,
+      "engagement_rate": 1.058,
+      "views_per_day": 567,
+      "tags": [
+        "armor",
+        "bulletproof",
+        "curiosity",
+        "did you know",
+        "facts",
+        "graphene",
+        "materials science",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "A 1‑gram graphene sheet halts a rifle round. The thinnest armor ever.\n\n📺 WHAT IF — Impossible scenarios, real physics.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 37,
+      "thumbnail": "https://i.ytimg.com/vi/ncg6C617usQ/hqdefault.jpg"
+    }
   },
   {
     "id": "lv_bM-pl2tA",
@@ -16078,6 +16153,31 @@
     "hook_score": 6,
     "word_count": 80,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261221_013127_how_it_works_40_nazca_lines_ancient_rainmaking_mac.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "hej6ks8yv7Q",
+    "title": "UNSOLVED #86 | 🧲 The Magnet That Makes Steel Balls Float – Unsolved!",
+    "uploaded_at": "2026-12-22T03:31:44.820458+00:00",
+    "hook": "Watch a fridge magnet snatch a steel ball and hold it mid‑air, as if defying gravity.",
+    "script": "Watch a fridge magnet snatch a steel ball and hold it mid‑air, as if defying gravity. An invisible tug‑of‑war between the magnet’s field and the ball’s eddy currents creates a perfect balance, trapping the sphere in a magnetic cushion. Yet the exact conditions—field strength, ball size, surface texture—still puzzle physicists; tiny variations make the levitation flicker or collapse. So the question remains: how can such a simple magnet generate a stable, weightless pocket that science can’t fully predict in everyday labs and homes worldwide, and what hidden forces linger unseen still.",
+    "topic": "Magnet vs. Steel Ball DIY Hover Trick",
+    "tags": [
+      "magnet",
+      "levitation",
+      "mystery",
+      "physics",
+      "DIY"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 86,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "photos",
+    "hook_score": 6,
+    "word_count": 91,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261222_032954_unsolved_86_the_magnet_that_makes_steel_balls_floa.mp4",
     "stats_fetched": false
   }
 ]
