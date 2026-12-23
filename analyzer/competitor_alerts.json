@@ -1,48 +1,27 @@
 {
-  "checked": "2026-12-22T03:29:49.796443",
+  "checked": "2026-12-23T02:51:36.030723",
   "threshold": 5000,
   "alerts": [
     {
-      "id": "nB3VjDPEDlo",
-      "title": "The Hardest Programming Job - Computerphile",
+      "id": "KnqFNr87ceo",
+      "title": "The Microsoft \"Whoopsie\" - Computerphile",
       "channel": "Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-21T13:00:05Z",
-      "views": 9262,
-      "likes": 164,
-      "comments": 1,
-      "engagement_rate": 1.781,
-      "views_per_day": 9262,
+      "published": "2026-12-22T13:00:23Z",
+      "views": 6611,
+      "likes": 98,
+      "comments": 3,
+      "engagement_rate": 1.528,
+      "views_per_day": 6611,
       "tags": [
         "computers",
         "computerphile",
         "computer",
         "science"
       ],
-      "description": "Systrems programming is difficult\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister",
-      "duration_secs": 59,
-      "thumbnail": "https://i.ytimg.com/vi/nB3VjDPEDlo/hqdefault.jpg"
-    },
-    {
-      "id": "-ljVR0gZx0k",
-      "title": "Privilege Escalation - Computerphile",
-      "channel": "Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "published": "2026-12-21T13:00:05Z",
-      "views": 7885,
-      "likes": 139,
-      "comments": 1,
-      "engagement_rate": 1.776,
-      "views_per_day": 7885,
-      "tags": [
-        "computers",
-        "computerphile",
-        "computer",
-        "science"
-      ],
-      "description": "Check out the main video: \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's Numberphile. More at https://www.",
-      "duration_secs": 48,
-      "thumbnail": "https://i.ytimg.com/vi/-ljVR0gZx0k/hqdefault.jpg"
+      "description": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in.\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/compute",
+      "duration_secs": 44,
+      "thumbnail": "https://i.ytimg.com/vi/KnqFNr87ceo/hqdefault.jpg"
     }
   ]
 }

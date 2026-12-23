@@ -16128,6 +16128,20 @@
       "description": "A 1‑gram graphene sheet halts a rifle round. The thinnest armor ever.\n\n📺 WHAT IF — Impossible scenarios, real physics.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 37,
       "thumbnail": "https://i.ytimg.com/vi/ncg6C617usQ/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.3859,
+      "rrp_hook": 0.5481,
+      "rrp_all": 0.5719,
+      "rrp_thirds": [
+        0.5045,
+        0.501,
+        0.7034
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 39.4,
+      "points": 100,
+      "fetched_at": "2026-12-23T02:55:22.438827+00:00"
     }
   },
   {
@@ -16153,7 +16167,38 @@
     "hook_score": 6,
     "word_count": 80,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261221_013127_how_it_works_40_nazca_lines_ancient_rainmaking_mac.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "lv_bM-pl2tA",
+      "title": "HOW IT WORKS #40 | 🌀 Nazca Lines: Ancient Rain‑Making Machines?",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-21T01:34:03Z",
+      "views": 520,
+      "likes": 2,
+      "comments": 0,
+      "engagement_rate": 0.385,
+      "views_per_day": 260,
+      "tags": [
+        "Nazca",
+        "ancient engineering",
+        "archaeology",
+        "curiosity",
+        "did you know",
+        "facts",
+        "lost civilizations",
+        "mindblown",
+        "mystery",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "Discover how Peru's famous desert drawings secretly harvested water for a lost civilization.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 32,
+      "thumbnail": "https://i.ytimg.com/vi/lv_bM-pl2tA/hqdefault.jpg"
+    }
   },
   {
     "id": "hej6ks8yv7Q",
@@ -16178,6 +16223,31 @@
     "hook_score": 6,
     "word_count": 91,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261222_032954_unsolved_86_the_magnet_that_makes_steel_balls_floa.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "t3uGOK3r2WY",
+    "title": "UNSOLVED #87 | 🔊 The Sun’s 5‑Minute Song No One Can Hear",
+    "uploaded_at": "2026-12-23T02:55:06.649040+00:00",
+    "hook": "The Sun hums a 5‑minute note that our ears can’t hear.",
+    "script": "Beneath its blinding glare, the Sun’s surface quivers like a massive drum, sending pressure waves deep into its core. Scientists call this helioseismology – they track the ripples with satellite eyes, turning tiny brightness flickers into a map of the star’s interior. Slowed and shifted into sound, those waves turn into a low, eerie five‑minute chord that no Earth instrument can record. Why does the Sun keep this secret song, and what does it whisper about the forces that power our solar system?",
+    "topic": "The Sun’s hidden vibration",
+    "tags": [
+      "Sun",
+      "helioseismology",
+      "space mystery",
+      "stellar physics",
+      "unsolved"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 87,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "videos",
+    "hook_score": 10,
+    "word_count": 83,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261223_025140_unsolved_87_the_suns_5minute_song_no_one_can_hear.mp4",
     "stats_fetched": false
   }
 ]
