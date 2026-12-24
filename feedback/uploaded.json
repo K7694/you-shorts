@@ -16198,6 +16198,20 @@
       "description": "Discover how Peru's famous desert drawings secretly harvested water for a lost civilization.\n\n📺 HOW IT WORKS — The hidden mechanics of everyday things.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 32,
       "thumbnail": "https://i.ytimg.com/vi/lv_bM-pl2tA/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.1979,
+      "rrp_hook": 0.46,
+      "rrp_all": 0.5129,
+      "rrp_thirds": [
+        0.3877,
+        0.4122,
+        0.7286
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 35.0,
+      "points": 100,
+      "fetched_at": "2026-12-24T02:55:47.603704+00:00"
     }
   },
   {
@@ -16248,6 +16262,31 @@
     "hook_score": 10,
     "word_count": 83,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261223_025140_unsolved_87_the_suns_5minute_song_no_one_can_hear.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "vW3cDbbibsc",
+    "title": "WHAT IF #13 | 💥 The Tiny Super‑Nova Inside Every Popcorn Kernel!",
+    "uploaded_at": "2026-12-24T02:55:32.786988+00:00",
+    "hook": "A single corn kernel can hold enough pressure to explode like a tiny bomb.",
+    "script": "A single corn kernel can hold enough pressure to explode like a tiny bomb. Inside each golden seed, water trapped in the starchy core heats to 180 °C, turning into steam that cannot escape the hard hull. Pressure climbs past 9 atm, forcing the hull to rupture; the gelatinized starch instantly expands, cooling into the airy foam we call popcorn. In a microwave the water heats evenly, making the kernels pop together, whereas stovetop heat causes a chaotic burst of pops. The pop is a miniature super‑nova in your bowl.",
+    "topic": "The hidden physics behind why popcorn pops",
+    "tags": [
+      "popcorn physics",
+      "food science",
+      "microwave vs stovetop",
+      "pressure explosion",
+      "starch gelatinization"
+    ],
+    "affiliate_program": "",
+    "archetype": "what_if",
+    "series": "WHAT IF",
+    "episode": 13,
+    "voice": "en-GB-RyanNeural",
+    "visual_variant": "photos",
+    "hook_score": 6,
+    "word_count": 90,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261224_025414_what_if_13_the_tiny_supernova_inside_every_popcorn.mp4",
     "stats_fetched": false
   }
 ]
