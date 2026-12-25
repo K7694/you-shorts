@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Quantum Tunneling in Everyday Objects",
-    "date": "2026-06-16T09:15:38.649959"
-  },
-  {
     "topic": "Quantum Decoherence in Everyday Objects",
     "date": "2026-06-17T08:46:50.074570"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "The hidden physics behind why popcorn pops",
     "date": "2026-12-24T02:54:35.178027"
+  },
+  {
+    "topic": "Why GPS satellites need Einstein's time trick",
+    "date": "2026-12-25T02:45:10.046185"
   }
 ]
