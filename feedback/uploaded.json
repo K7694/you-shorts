@@ -16292,7 +16292,38 @@
     "hook_score": 10,
     "word_count": 83,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261223_025140_unsolved_87_the_suns_5minute_song_no_one_can_hear.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "t3uGOK3r2WY",
+      "title": "UNSOLVED #87 | \ud83d\udd0a The Sun\u2019s 5\u2011Minute Song No One Can Hear",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-23T02:55:34Z",
+      "views": 118,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate": 0.0,
+      "views_per_day": 59,
+      "tags": [
+        "Sun",
+        "curiosity",
+        "did you know",
+        "facts",
+        "helioseismology",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "space mystery",
+        "stellar physics",
+        "universe",
+        "unsolved"
+      ],
+      "description": "A hidden solar symphony pulses inside our star \u2013 and we still can't listen. Why?\n\n\ud83d\udcfa UNSOLVED \u2014 One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 32,
+      "thumbnail": "https://i.ytimg.com/vi/t3uGOK3r2WY/hqdefault.jpg"
+    }
   },
   {
     "id": "vW3cDbbibsc",
@@ -16342,6 +16373,31 @@
     "hook_score": 7,
     "word_count": 70,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261225_024449_unsolved_88_gps_einstein_the_hidden_time_trick_tha.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "LnIzcoU2L5w",
+    "title": "WHAT IF #14 | \u26a1\ufe0fThe 100\u2011Year Battery Hidden in a Grain of Sand",
+    "uploaded_at": "2026-12-26T02:37:49.803344+00:00",
+    "hook": "A single grain of sand can hold a charge for decades.",
+    "script": "A single grain of sand can hold a charge for decades. When quartz crystals are heated past 500\u202f\u00b0C and then cooled in an electric field, their tiny dipoles freeze in place, turning the grain into an electret\u2014nature\u2019s permanent battery. In the 1920s, carbon microphones used this effect to capture sound without any external power. Today researchers embed electret sand in roadways to harvest vibrations, and in wearable fabrics that power sensors from the wearer's movement. The next time you feel static, remember: a humble grain is silently storing electricity for generations.",
+    "topic": "Electret sand grain storing charge for years",
+    "tags": [
+      "electret",
+      "sand battery",
+      "energy harvesting",
+      "physics",
+      "microphones"
+    ],
+    "affiliate_program": "",
+    "archetype": "what_if",
+    "series": "WHAT IF",
+    "episode": 14,
+    "voice": "en-GB-RyanNeural",
+    "visual_variant": "photos",
+    "hook_score": 6,
+    "word_count": 92,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261226_023608_what_if_14_the_100year_battery_hidden_in_a_grain_o.mp4",
     "stats_fetched": false
   }
 ]
