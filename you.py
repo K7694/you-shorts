@@ -409,6 +409,8 @@ def _log_upload(video_id: str, script: dict, title: str):
         # performance. It's a hand-written heuristic that has never been
         # checked for whether it actually predicts views or subscribers.
         "hook_score":        script.get("hook_score", 0),
+        # Which opening treatment this video got (report.py compares them).
+        "opening":           "v2" if OPENING_V2 else "v1",
         "word_count":        len(script.get("script", "").split()),
         # Public URL of the rendered mp4 on the monthly GitHub Release
         # (None if the archive failed). Read by compilations + cross-post.
@@ -871,9 +873,8 @@ def _critique_and_revise(data: dict) -> dict:
         f"You are a ruthless script editor for a ~35-second science Short.\n\n"
         f"SCRIPT (one sentence per line):\n{numbered}\n\n"
         f"Exactly ONE line is the weakest — the one most likely to make a viewer "
-        f"swipe away. Retention for this channel troughs at ~36% of runtime — the "
-        f"opening and the ending already work, the stretch just after the hook does "
-        f"not. Weight lines 2-4 most heavily: a line there that stacks short closed "
+        f"swipe away. This channel loses viewers in the first 10 seconds; the ending "
+        f"already works. Weight lines 2-4 most heavily: a line there that stacks short closed "
         f"sentences, re-poses the question the hook already asked, or states "
         f"something abstract instead of concrete is the weakest line. Pick line 1 "
         f"only if the opening is genuinely vague.\n\n"
@@ -997,6 +998,41 @@ def _fix_verbatim_loop(data: dict, threshold: float = 0.5) -> dict:
     return data
 
 
+def _ensure_hook_spoken(data: dict) -> dict:
+    """Make the narration actually START with the hook.
+
+    The prompt returns `hook` and `script` separately and nothing checked
+    they agreed: by Nov-Dec 2026 only ~37% of scripts opened with their own
+    hook (90% in Jul-Aug). The rest opened on scene-setting and the hook was
+    never heard or seen. Also strips "!" from the hook: hooks with one
+    measured worse in the first 3s (0.383 vs 0.454, n=12 vs 165).
+    """
+    hook = re.sub(r"\s*!+(?=\s|$)", ".", (data.get("hook") or "").strip().strip('"'))
+    script = (data.get("script") or "").strip()
+    if not hook or not script:
+        return data
+    if hook[-1] not in ".?…":
+        hook += "."
+
+    def toks(t):
+        return re.findall(r"[a-z0-9]+", t.lower())
+
+    h = toks(hook)
+    # Compare against as many opening sentences as the hook has (it may be two).
+    n = max(1, len(re.findall(r"[.!?…](?=\s|$)", hook)))
+    parts = re.split(r"(?<=[.!?…])\s+", script)
+    lead, rest = " ".join(parts[:n]), " ".join(parts[n:])
+    a, b = set(h), set(toks(lead))
+    if a and len(a & b) / len(a | b) >= 0.6:
+        # Same line, maybe lightly reworded: speak the hook, don't say it twice.
+        data["script"] = f"{hook} {rest}".strip()
+    elif toks(script)[:len(h)] != h:
+        print(f"   🎣 Hook was missing from the narration — now spoken first: {hook[:60]}")
+        data["script"] = f"{hook} {script}"
+    data["hook"] = hook
+    return data
+
+
 def _finalize_script(data: dict) -> dict:
     """Shared post-processing: repair a repeated closing line, save the topic
     for dedup, build caption lines.
@@ -1005,6 +1041,8 @@ def _finalize_script(data: dict) -> dict:
     or last line), then the loop repair judges the result, then captions are
     built from the final text.
     """
+    if OPENING_V2:
+        data = _ensure_hook_spoken(data)
     data = _critique_and_revise(data)
     data = _fix_verbatim_loop(data)
     _save_used_topic(data.get("topic", "unknown"))
@@ -1280,7 +1318,11 @@ stock photo library, so:
   "galaxy", "human brain", "ocean depths", "lightning storm", "dna")
 - Each query must match the concrete thing the narration describes at that beat
 - Prefer dramatic, cinematic natural/scientific subjects that exist as photos
-- Query 1 should be the most visually striking (it's the first frame)
+- Queries 1-{OPENING_BEATS} all play in the FIRST 10 SECONDS, about {OPENING_BEAT_SEC:g}s each. They must
+  show the actual subject of the hook and second sentence, from different angles
+- Query 1 is the first frame: the hook's subject itself, instantly recognisable
+- If the real subject is too rare or tiny for stock footage (e.g. a tardigrade),
+  query its closest real-world setting or tool ("microscope", "moss macro")
 - NO sentences, NO abstract concepts, NO text/UI/logos, NO specific named people'''
         else:
             image_prompt_instructions = f'''
@@ -1291,7 +1333,8 @@ one per beat of the script (they play as a slideshow with slow pan-zoom).
 - Style: dark cinematic, high contrast, deep blues/purples, hyper-realistic
 - Think: cosmic scales, microscopic zooms, impossible physics visualized, dramatic lighting
 - NO text, NO watermarks, NO realistic human faces'''
-        image_prompt_json = ',\n    "image_prompts": ["query1", "query2", "query3", "query4", "query5"]'
+        image_prompt_json = ',\n    "image_prompts": [' + ", ".join(
+            f'"query{n + 1}"' for n in range(IMAGES_PER_VIDEO)) + "]"
 
     prompt = f"""You are the world's most viral YouTube Shorts scriptwriter. Your scripts have generated billions of views by making people feel awe, curiosity, and the urge to share.
 
@@ -1315,15 +1358,19 @@ THE OPENING LINE (first 2-3 seconds — decides everything):
   or pose a sharp, irresistible question.
   GOOD (specific, makes you NEED the answer):
     • "Fire a gun on the Moon and the bullet could hit you in the back."
-    • "There is a version of you that never existed."
-    • "Your body replaced almost every cell since you started reading this."
+    • "A radio telescope caught a 72-second signal in 1977. It never came back."
+    • "A storm on Saturn has six straight sides, and it is wider than Earth."
   BAD (vague, no pull): "Reality is a mirror." "The darkest truth." "Space is strange."
 - If it could be the title of ten different videos, it's too vague — make it sharper.
+- Measured on 177 of this channel's videos: hooks about a strange THING, PLACE or
+  EVENT hold viewers better than hooks about "you" or "your". Prefer the thing.
+  A real number, year or place name in the hook also helps, if you are certain of it.
+- No exclamation marks. State it flat and let the fact do the work.
+- Max 14 words. The "script" MUST begin with the hook, word for word.
 
 THE SECOND BEAT (seconds 3-10 — where this channel actually loses people):
-- Measured across 57 videos: retention is strong at the open (0.54 vs peers),
-  troughs at ~36% of runtime, then recovers to 0.58 by the end. The opening
-  and the ending are already working. THIS stretch is not.
+- Viewers leave here, not at the end. The sentence right after the hook must
+  raise the stakes of the hook. Do NOT back up to explain, define or set a scene.
 - By second 4 the viewer has accepted the premise and is deciding one thing:
   "is this actually going somewhere?" Answer it before second 10.
 - ⛔ Do NOT stack short closed sentences here. Every full stop is an exit
@@ -1672,6 +1719,22 @@ def _download_ai_image(prompt: str, path: str, index: int) -> bool:
         return False
 
 
+def _pick_stock(pool: list, query: str, index: int, text_of) -> dict:
+    """Choose a search result. For the opening beats, take the one whose own
+    description best matches the query; the old `pool[index]` handed beat 4
+    the FOURTH-best result. Falls back to that when nothing matches."""
+    if OPENING_V2 and index < OPENING_BEATS:
+        want = {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", query.lower())}
+
+        def score(item):
+            return len(want & {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", (text_of(item) or "").lower())})
+
+        best = max(pool, key=score)      # max() keeps search order on ties
+        if score(best):
+            return best
+    return pool[index % len(pool)]
+
+
 def _download_pexels_image(query: str, path: str, index: int, used_ids: set) -> bool:
     """Download one portrait stock photo from Pexels (free API key).
 
@@ -1715,7 +1778,7 @@ def _download_pexels_image(query: str, path: str, index: int, used_ids: set) -> 
             if not pool:
                 continue
 
-            photo = pool[index % len(pool)]
+            photo = _pick_stock(pool, attempt_q, index, lambda p: p.get("alt"))
             used_ids.add(photo.get("id"))
             src = photo.get("src", {})
             img_url = src.get("portrait") or src.get("large2x") or src.get("original")
@@ -1794,7 +1857,7 @@ def _download_pexels_video(query: str, path: str, index: int, used_ids: set) -> 
             pool = fresh or videos
             if not pool:
                 continue
-            video = pool[index % len(pool)]
+            video = _pick_stock(pool, attempt_q, index, lambda v: v.get("url"))  # slug describes it
             used_ids.add(video.get("id"))
 
             # Choose the smallest portrait file that covers our height
@@ -1838,18 +1901,34 @@ def generate_video_clips(prompts: list, session_id: str) -> list:
     return paths
 
 
+def _beat_durations(n: int, duration: float) -> list:
+    """Seconds each visual stays up: fast cuts in the opening, slower after.
+
+    Equal beats held the first picture for ~7.5s, i.e. most of the window
+    in which viewers decide. With too few visuals, opens with fewer fast
+    cuts rather than leaving one picture up for the rest of the video.
+    """
+    if OPENING_V2:
+        for k in range(min(OPENING_BEATS, n - 1), 0, -1):
+            rest = (duration - k * OPENING_BEAT_SEC) / (n - k)
+            if OPENING_BEAT_SEC <= rest <= 9.0:
+                return [OPENING_BEAT_SEC] * k + [rest] * (n - k)
+    return [duration / n] * n
+
+
 def _make_video_montage(clips: list, duration: float, path: str) -> bool:
     """Concatenate stock clips into one 9:16 track, one beat per clip.
 
-    Each clip is looped/trimmed to duration/len(clips), scaled+cropped
+    Each clip is looped/trimmed to its _beat_durations slot, scaled+cropped
     to cover 1080x1920, muted (voiceover+BGM are added later, same as
     the slideshow path).
     """
     if not clips:
         return False
-    t_each = duration / len(clips)
+    beats = _beat_durations(len(clips), duration)
     inputs, filters, labels = [], [], []
     for i, clip in enumerate(clips):
+        t_each = beats[i]
         inputs += ["-stream_loop", "-1", "-t", f"{t_each:.3f}", "-i", clip]
         filters.append(
             f"[{i}:v]scale={VIDEO_WIDTH}:{VIDEO_HEIGHT}:force_original_aspect_ratio=increase,"
@@ -2115,7 +2194,27 @@ def _ass_time(sec: float) -> str:
     return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
 
 
-def _make_captions_whisper(word_ts: list, path: str, highlight_hex: str = "&H0000FFFF"):
+def _hook_card(hook: str) -> str:
+    """ASS event: the hook as big text in the upper third from frame 0, so the
+    premise lands with the sound off and before the first word is spoken."""
+    words = _caption_safe(hook).upper().split()
+    if not words or len(words) > 18:
+        return ""                      # too long to read in time
+    lines, cur = [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > 18:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    lines.append(cur)
+    y = int(VIDEO_HEIGHT * 0.30)
+    return (f"Dialogue: 1,{_ass_time(0)},{_ass_time(OPENING_HOOK_CARD_SEC)},Hook,,0,0,0,,"
+            rf"{{\an5\pos({VIDEO_WIDTH // 2},{y})\fad(0,150)}}" + r"\N".join(lines) + "\n")
+
+
+def _make_captions_whisper(word_ts: list, path: str, highlight_hex: str = "&H0000FFFF",
+                           hook: str = ""):
     """Word-by-word highlighted ASS captions.
 
     `highlight_hex` is the per-series accent colour (ASS uses BGR order),
@@ -2132,10 +2231,13 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
 Style: Main,{CAPTION_FONT},{CAPTION_SIZE},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,8,5,5,80,80,350,1
+Style: Hook,{CAPTION_FONT},{int(CAPTION_SIZE * 1.15)},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,9,5,5,60,60,350,1
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """
+    if hook and OPENING_V2:
+        ass += _hook_card(hook)
     cx = VIDEO_WIDTH // 2
     # Lower third, proportional so it sits correctly in both the 9:16
     # Shorts frame and the 16:9 long-form frame.
@@ -2154,6 +2256,13 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
         for j, current in enumerate(chunk):
             w_start = current["start"]
             w_end = current["end"] if j < len(chunk) - 1 else chunk_end
+            fade = r"\fad(60,40)"
+            if OPENING_V2:
+                # Fading on every word made the captions pulse and blink out
+                # in the gaps. Hold the line; only the highlight moves.
+                if j < len(chunk) - 1:
+                    w_end = chunk[j + 1]["start"]
+                fade = ""
 
             parts = []
             for k, w in enumerate(chunk):
@@ -2165,7 +2274,7 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
                 else:
                     parts.append(word_upper)
 
-            text = rf"{{\an5\pos({cx},{cy})\fad(60,40)}}" + " ".join(parts)
+            text = rf"{{\an5\pos({cx},{cy}){fade}}}" + " ".join(parts)
             ass += f"Dialogue: 0,{_ass_time(w_start)},{_ass_time(w_end)},Main,,0,0,0,,{text}\n"
 
     # Explicit UTF-8: without it Windows falls back to cp1252 and the
@@ -2224,7 +2333,10 @@ def _make_slideshow(images: list, duration: float, path: str, fast: bool = False
     1080x1920), skips the per-frame unsharp, and encodes with a quicker
     preset. Visually indistinguishable after the downscale.
     """
-    t_each = duration / len(images)
+    beats = _beat_durations(len(images), duration)
+    # Crossfade between beats. The opening cuts are near-hard: an 0.8s
+    # dissolve would eat a third of a 2.5s shot.
+    fades = [0.2 if OPENING_V2 and b <= OPENING_BEAT_SEC else 0.8 for b in beats]
     inputs = []
     filters = []
     work_w = int(VIDEO_WIDTH * (1.3 if fast else 2))
@@ -2234,8 +2346,9 @@ def _make_slideshow(images: list, duration: float, path: str, fast: bool = False
               "eq=contrast=1.15:saturation=1.2:brightness=-0.02,unsharp=5:5:1.0:5:5:0.0,")
 
     for i, img in enumerate(images):
-        inputs.extend(["-loop", "1", "-t", str(t_each + 0.8), "-i", img])
-        frames = int((t_each + 0.8) * VIDEO_FPS)
+        hold = beats[i] + fades[i]
+        inputs.extend(["-loop", "1", "-t", f"{hold:.3f}", "-i", img])
+        frames = int(round(hold * VIDEO_FPS))
 
         # Alternate zoom directions
         if i % 3 == 0:
@@ -2266,8 +2379,8 @@ def _make_slideshow(images: list, duration: float, path: str, fast: bool = False
         prev = "v0"
         for i in range(1, len(images)):
             label = "out" if i == len(images) - 1 else f"x{i}"
-            offset = max(0, t_each * i - 0.4 * i)
-            fc += f"[{prev}][v{i}]xfade=transition=fade:duration=0.8:offset={offset:.2f}[{label}];"
+            offset = sum(beats[:i])
+            fc += f"[{prev}][v{i}]xfade=transition=fade:duration={fades[i - 1]}:offset={offset:.2f}[{label}];"
             prev = label
         fc = fc.rstrip(";")
 
@@ -2303,7 +2416,7 @@ def assemble_video(audio: str, images: list, captions: list, filename: str,
                    caption_hex: str = "&H0000FFFF",
                    preset: str = "medium", crf: str = "18",
                    fast_slideshow: bool = False,
-                   prebuilt_track: str = None) -> str:
+                   prebuilt_track: str = None, hook: str = "") -> str:
     """Assemble final video: visuals + audio + captions → .mp4
 
     Visual track priority: gameplay (USE_BACKGROUND_VIDEO) → stock video
@@ -2424,7 +2537,7 @@ def assemble_video(audio: str, images: list, captions: list, filename: str,
     # Step 2: Captions (word-synced via Whisper, or fallback)
     subs_path = str(TEMP_DIR / f"{filename}_subs.ass")
     if word_timestamps:
-        _make_captions_whisper(word_timestamps, subs_path, caption_hex)
+        _make_captions_whisper(word_timestamps, subs_path, caption_hex, hook=hook)
         print("      ✅ Captions done (word-synced)")
     else:
         _make_captions_fallback(captions, duration - 0.3, subs_path)
@@ -2873,7 +2986,8 @@ def create_video(topic: str = None, upload: bool = True) -> dict:
         print("\n  ┌─ 4/5 ── 🎬 DIRECTOR ───────────────────────")
         video_path = assemble_video(audio_path, images, script["caption_lines"], sid,
                                     word_timestamps=word_ts, video_clips=video_clips,
-                                    caption_hex=script.get("caption_hex", "&H0000FFFF"))
+                                    caption_hex=script.get("caption_hex", "&H0000FFFF"),
+                                    hook=script.get("hook", ""))
         r["video"] = video_path
 
         # Generate thumbnail from first AI image (must happen before temp cleanup)

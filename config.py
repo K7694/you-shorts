@@ -222,7 +222,20 @@ VIDEO_HEIGHT = 1920
 VIDEO_FPS = 30
 
 # Number of AI images per video (more = more visual variety)
-IMAGES_PER_VIDEO = 5
+IMAGES_PER_VIDEO = 8
+
+# ── Opening v2 (2026-12-28): the first 10 seconds ─────────────────
+# Watching the rendered Shorts showed one picture held for 7-8s, and ~63%
+# of Nov-Dec scripts never spoke their own hook. v2: hook always spoken
+# first and shown as a card, OPENING_BEATS fast cuts, better-matched stock
+# for those cuts, no per-word caption flicker. Uploads are tagged
+# "opening": "v2"; REPORT.md compares them with the 30 before.
+# READOUT at 30 videos. False restores the old opening's rendering and
+# hook handling (prompt wording stays).
+OPENING_V2 = True
+OPENING_BEATS = 4             # visuals inside the opening window
+OPENING_BEAT_SEC = 2.5        # seconds each
+OPENING_HOOK_CARD_SEC = 3.0   # how long the on-screen hook stays up
 
 # Caption styling
 CAPTION_FONT = "Impact"
@@ -584,8 +597,8 @@ CONTENT_SERIES = {
         "caption_hex": "&H0000D7FF",             # amber (ASS = BGR)
         "promise": "One unsolved mystery, every day.",
         "structure": (
-            "COLD OPEN with the strangest single detail of the case (no setup, "
-            "start mid-story). Then the FACTS — what was observed, when, by whom. "
+            "HOOK: the strangest single detail of the case, stated flat (no setup). "
+            "Then the FACTS — what was observed, when, by whom. "
             "Then THE PROBLEM — why every explanation fails. End on the open "
             "question, unresolved. Never invent a solution."
         ),
@@ -597,8 +610,8 @@ CONTENT_SERIES = {
         "caption_hex": "&H00FFFF00",               # cyan
         "promise": "The hidden mechanics of everyday things.",
         "structure": (
-            "Open with the everyday thing people never question. Then REVEAL the "
-            "counterintuitive mechanism, step by step, each step a short sentence. "
+            "HOOK: the impossible-sounding thing it does, named concretely. Then REVEAL "
+            "the counterintuitive mechanism step by step, each step raising a new 'how?'. "
             "Build to the 'oh THAT's why' moment. Close by pointing back at the "
             "ordinary object so they never see it the same way."
         ),

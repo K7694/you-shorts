@@ -309,6 +309,28 @@ Any CTA work gets its own flag (`CTA_ENABLED`). Left here because a
 planning session that had read the whole codebase description still
 proposed "repurpose MONETIZATION_ENABLED" — the name invites it.
 
+## 3j. Nobody had watched the first ten seconds (2026-12-28)
+
+Months of prompt tuning went into "the opening line". Watching two rendered
+Shorts showed what the text features never could:
+
+- one picture sat on screen for 7-8s, often unrelated to the subject
+- the hook was frequently never spoken: `hook` and `script` are separate
+  JSON fields and nothing checked they agreed (90% in Jul-Aug, ~37% Nov-Dec)
+- captions faded on every word, so they pulsed and blinked out
+
+**Fix (`OPENING_V2`):** hook forced to be line one and shown as a card,
+4 cuts in the first 10s, stock matched on its own description for those cuts.
+
+**Honest limits.** Hook-spoken vs not showed no significant retention
+difference (n=177, p=0.92 first 3s; last 90, p=0.11 opening third), so this
+is a fix for an obvious defect, not a proven lever. What did separate
+(n=177, first 3s): "you/your" hooks 0.395 vs 0.467 (p=0.001), hooks with "!"
+0.383 vs 0.454 (p=0.047, n=12). About nine features were tested, so only the
+first survives correction. Several things changed at once: the readout can
+say whether v2 works, not which part did.
+**Readout:** REPORT.md, opening v2 vs the 30 before, at 30 videos.
+
 ## 4. Process lessons
 
 - **Change one thing per batch.** The clean Phase 0 vs Phase 1 comparison

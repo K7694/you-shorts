@@ -284,6 +284,17 @@ def build() -> str:
     if ret["thirds"]:
         t = ret["thirds"]
         L.append(f"- last 30 recorded: opening {t[0]} · middle **{t[1]}** · final {t[2]} · overall {ret['rrp_all']} (n={ret['n_curve']})")
+    v2 = [u["retention"] for u in uploads if u.get("opening") == "v2"
+          and len((u.get("retention") or {}).get("rrp_thirds") or []) == 3][:30]
+    v1 = [u["retention"] for u in uploads if u.get("opening") != "v2"
+          and len((u.get("retention") or {}).get("rrp_thirds") or []) == 3][-30:]
+    if v2 and v1:
+        def _m(rs, f):
+            return round(st.mean(f(r) for r in rs), 3)
+        L.append(f"- **opening v2** (n={len(v2)}/30) vs the {len(v1)} before: "
+                 f"first 3 s {_m(v2, lambda r: r['rrp_hook'])} vs {_m(v1, lambda r: r['rrp_hook'])} · "
+                 f"opening third {_m(v2, lambda r: r['rrp_thirds'][0])} vs {_m(v1, lambda r: r['rrp_thirds'][0])}"
+                 + ("" if len(v2) >= 30 else " — too early to judge"))
     L.append("")
 
     L.append("## Long-form")
