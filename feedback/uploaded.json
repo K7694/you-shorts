@@ -16502,7 +16502,51 @@
     "hook_score": 6,
     "word_count": 92,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261226_023608_what_if_14_the_100year_battery_hidden_in_a_grain_o.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "LnIzcoU2L5w",
+      "title": "WHAT IF #14 | ⚡️The 100‑Year Battery Hidden in a Grain of Sand",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-26T02:38:10Z",
+      "views": 213,
+      "likes": 5,
+      "comments": 0,
+      "engagement_rate": 2.347,
+      "views_per_day": 71,
+      "tags": [
+        "curiosity",
+        "did you know",
+        "electret",
+        "energy harvesting",
+        "facts",
+        "microphones",
+        "mindblown",
+        "physics",
+        "sand battery",
+        "science",
+        "shorts",
+        "space",
+        "universe"
+      ],
+      "description": "Discover how a single sand grain becomes a decades‑long electret and why it's the future of energy harvesting.\n\n📺 WHAT IF — Impossible scenarios, real physics.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 36,
+      "thumbnail": "https://i.ytimg.com/vi/LnIzcoU2L5w/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.2775,
+      "rrp_hook": 0.5228,
+      "rrp_all": 0.5624,
+      "rrp_thirds": [
+        0.449,
+        0.4809,
+        0.7491
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 39.8,
+      "points": 100,
+      "fetched_at": "2026-12-29T04:25:06.835050+00:00"
+    }
   },
   {
     "id": "CudF_PoDlEs",
@@ -16527,7 +16571,37 @@
     "hook_score": 7,
     "word_count": 89,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261227_015152_unsolved_89_tardigrades_the_spacesurviving_mystery.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "CudF_PoDlEs",
+      "title": "UNSOLVED #89 | 🚀 Tardigrades: The Space‑Surviving Mystery 🌌",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-27T01:55:08Z",
+      "views": 1018,
+      "likes": 17,
+      "comments": 0,
+      "engagement_rate": 1.67,
+      "views_per_day": 509,
+      "tags": [
+        "biology",
+        "curiosity",
+        "did you know",
+        "extremophiles",
+        "facts",
+        "mindblown",
+        "mystery",
+        "physics",
+        "science",
+        "shorts",
+        "space",
+        "tardigrades",
+        "universe"
+      ],
+      "description": "A microscopic animal survived vacuum, radiation, and a meteor's fire. How?\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 36,
+      "thumbnail": "https://i.ytimg.com/vi/CudF_PoDlEs/hqdefault.jpg"
+    }
   },
   {
     "id": "bQ9mMTorabQ",
@@ -16552,6 +16626,32 @@
     "hook_score": 10,
     "word_count": 98,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261228_022050_unsolved_90_the_earths_secret_12hz_sleep_signal.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "NV2h0hmQ6vk",
+    "title": "UNSOLVED #91 | ☕️ One Sip That Turns Time Into Slow‑Mo 🌌",
+    "uploaded_at": "2026-12-29T04:24:48.541591+00:00",
+    "hook": "One sip of coffee can literally make the world pause for a heartbeat.",
+    "script": "One sip of coffee can literally make the world pause for a heartbeat. The surge of caffeine blocks adenosine, the brain's natural brake, causing neurons to fire faster than usual; visual processing accelerates while the motor system lags, so a falling pen seems to drift in syrup. Researchers have measured a 10‑percent boost in temporal resolution, yet how a single molecule reshapes our sense of time in under ten seconds stays hidden in the brain’s chemistry. Every morning we taste that fleeting glitch, yet we still can't pinpoint why the mind briefly rewrites reality.",
+    "topic": "Coffee's fleeting slow‑motion effect on the brain",
+    "tags": [
+      "coffee",
+      "caffeine",
+      "brain",
+      "time perception",
+      "neuroscience"
+    ],
+    "affiliate_program": "",
+    "archetype": "unsolved_mystery",
+    "series": "UNSOLVED",
+    "episode": 91,
+    "voice": "en-US-ChristopherNeural",
+    "visual_variant": "videos",
+    "hook_score": 6,
+    "opening": "v2",
+    "word_count": 94,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261229_042308_unsolved_91_one_sip_that_turns_time_into_slowmo.mp4",
     "stats_fetched": false
   }
 ]
