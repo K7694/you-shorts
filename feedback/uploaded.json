@@ -16601,6 +16601,20 @@
       "description": "A microscopic animal survived vacuum, radiation, and a meteor's fire. How?\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 36,
       "thumbnail": "https://i.ytimg.com/vi/CudF_PoDlEs/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.2156,
+      "rrp_hook": 0.4832,
+      "rrp_all": 0.5136,
+      "rrp_thirds": [
+        0.4001,
+        0.4322,
+        0.6991
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 38.6,
+      "points": 100,
+      "fetched_at": "2026-12-30T03:01:27.477549+00:00"
     }
   },
   {
@@ -16626,7 +16640,38 @@
     "hook_score": 10,
     "word_count": 98,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261228_022050_unsolved_90_the_earths_secret_12hz_sleep_signal.mp4",
-    "stats_fetched": false
+    "stats_fetched": true,
+    "stats": {
+      "id": "bQ9mMTorabQ",
+      "title": "UNSOLVED #90 | 🌍 The Earth's Secret 12 Hz Sleep Signal",
+      "channel": "KnowMore-Dailyday",
+      "channel_id": "UCHtbCqWS1GArvFdRQr4vifA",
+      "published": "2026-12-28T02:23:24Z",
+      "views": 43,
+      "likes": 2,
+      "comments": 0,
+      "engagement_rate": 4.651,
+      "views_per_day": 22,
+      "tags": [
+        "12Hz",
+        "Earth vibration",
+        "brainwaves",
+        "curiosity",
+        "did you know",
+        "facts",
+        "mindblown",
+        "physics",
+        "science",
+        "shorts",
+        "sleep science",
+        "space",
+        "universe",
+        "unsolved mystery"
+      ],
+      "description": "A hidden planetary rhythm may be syncing with our brainwaves. The mystery remains unsolved.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
+      "duration_secs": 40,
+      "thumbnail": "https://i.ytimg.com/vi/bQ9mMTorabQ/hqdefault.jpg"
+    }
   },
   {
     "id": "NV2h0hmQ6vk",
@@ -16652,6 +16697,32 @@
     "opening": "v2",
     "word_count": 94,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261229_042308_unsolved_91_one_sip_that_turns_time_into_slowmo.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "Mm7wJ6_HJjU",
+    "title": "MIND BENDER #16 | ✨ Why Wet Roads Glitter Like Stars – The Hidden Physics",
+    "uploaded_at": "2026-12-30T03:01:05.902195+00:00",
+    "hook": "Rain hits asphalt and the surface erupts in diamonds.",
+    "script": "Rain hits asphalt and the surface erupts in diamonds. A thin film of tire oil spreads into countless tiny layers that act like prisms, while the storm’s static charge turns raindrops into miniature capacitors that bend light. The combined effect creates a galaxy of glitter that flashes with every headlight. To see it yourself, splash a few drops on a dry patch, shine a flashlight at a low angle, and watch the road burst into a cascade of sparkling specks that vanish as the light moves.",
+    "topic": "Why wet roads sparkle with static and oil",
+    "tags": [
+      "wet roads",
+      "static electricity",
+      "oil film",
+      "science short",
+      "physics trick"
+    ],
+    "affiliate_program": "",
+    "archetype": "mind_blowing_fact",
+    "series": "MIND BENDER",
+    "episode": 16,
+    "voice": "en-US-AndrewMultilingualNeural",
+    "visual_variant": "photos",
+    "hook_score": 6,
+    "opening": "v2",
+    "word_count": 86,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261230_025810_mind_bender_16_why_wet_roads_glitter_like_stars_th.mp4",
     "stats_fetched": false
   }
 ]
