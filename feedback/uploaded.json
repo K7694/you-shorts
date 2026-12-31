@@ -16671,6 +16671,20 @@
       "description": "A hidden planetary rhythm may be syncing with our brainwaves. The mystery remains unsolved.\n\n📺 UNSOLVED — One unsolved mystery, every day.\nSubscribe for a new episode every day.\n\n#shorts #science #mindblown",
       "duration_secs": 40,
       "thumbnail": "https://i.ytimg.com/vi/bQ9mMTorabQ/hqdefault.jpg"
+    },
+    "retention": {
+      "awr_hook": 1.2699,
+      "rrp_hook": 0.5105,
+      "rrp_all": 0.5987,
+      "rrp_thirds": [
+        0.4608,
+        0.4813,
+        0.8467
+      ],
+      "hook_window_s": 3.0,
+      "duration_est_s": 42.2,
+      "points": 100,
+      "fetched_at": "2026-12-31T03:05:29.783334+00:00"
     }
   },
   {
@@ -16723,6 +16737,32 @@
     "opening": "v2",
     "word_count": 86,
     "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261230_025810_mind_bender_16_why_wet_roads_glitter_like_stars_th.mp4",
+    "stats_fetched": false
+  },
+  {
+    "id": "4-hZnB74850",
+    "title": "MIND BENDER #17 | 🪸 The Jellyfish That Beats Death – Immortal Sea Creature",
+    "uploaded_at": "2026-12-31T03:05:07.524594+00:00",
+    "hook": "A jellyfish can cheat death by rewriting its own DNA.",
+    "script": "A jellyfish can cheat death by rewriting its own DNA. The tiny Turritopsis dohrnii, once it reaches adulthood, triggers a cellular cascade that transforms its mature cells back into the primitive polyp stage, essentially hitting a biological reset button. It then grows into a mature medusa again, and can repeat the process indefinitely—only predators or disease can end its run. In theory, this creature could live forever, looping through life and death without ever aging, a true case of biological immortality hidden in the ocean's depths.",
+    "topic": "Immortal jellyfish that reverses its life cycle",
+    "tags": [
+      "jellyfish",
+      "immortality",
+      "biology",
+      "nature",
+      "science"
+    ],
+    "affiliate_program": "",
+    "archetype": "mind_blowing_fact",
+    "series": "MIND BENDER",
+    "episode": 17,
+    "voice": "en-US-AndrewMultilingualNeural",
+    "visual_variant": "videos",
+    "hook_score": 7,
+    "opening": "v2",
+    "word_count": 86,
+    "render_url": "https://github.com/K7694/you-shorts/releases/download/renders-2026-12/20261231_025951_mind_bender_17_the_jellyfish_that_beats_death_immo.mp4",
     "stats_fetched": false
   }
 ]
