@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Firing a gun on the moon",
-    "date": "2026-06-23T07:05:14.807777"
-  },
-  {
     "topic": "Stranded on deserted planet",
     "date": "2026-06-24T07:02:40.343571"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "The Yonaguni underwater monoliths",
     "date": "2027-01-01T03:09:37.405527"
+  },
+  {
+    "topic": "Electromagnetic railgun acceleration explained",
+    "date": "2027-01-02T02:55:19.372799"
   }
 ]
